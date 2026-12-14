@@ -11,7 +11,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "00f5648771b2": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -46,14 +46,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "0383bc651831": {
   "description": "Classical music at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "03a5fa1d10b4": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -67,7 +67,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "043892a86223": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -81,7 +81,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "04ac358c5619": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -95,7 +95,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "04b9496f1a85": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -116,7 +116,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "05faa76d6fb6": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -130,7 +130,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "06421c77490c": {
+  "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "064c15b7797c": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -144,7 +151,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "06996839c2b5": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -166,6 +173,13 @@
   "source": "template",
   "created": "2026-09-27",
   "last_seen": "2026-11-23"
+ },
+ "06e6a494ba69": {
+  "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "07307af05ad2": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -209,19 +223,26 @@
   "created": "2026-11-23",
   "last_seen": "2026-11-23"
  },
+ "0b3e59f70685": {
+  "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "0bce2200959d": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "0c589840ef82": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "0c5af68e9a3a": {
   "description": "Event at Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -284,7 +305,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "104fd781473a": {
+  "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "10572fbc5044": {
   "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -298,7 +326,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "10be2c6db0d2": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -319,7 +347,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "11bed6a9c671": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -403,14 +431,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "14bdcebda055": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "14df486e133f": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -431,7 +459,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "155d56170304": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -445,7 +473,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "15bd3866483e": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -466,7 +494,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "15f7317362fa": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -480,7 +508,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "165825795a91": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -494,14 +522,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "171ff70f927a": {
   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "179b3a02a284": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -529,7 +557,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "18e619d145c9": {
   "description": "Business event at Saalbau Schönhof (Müz), Frankfurt. See the organiser's page for programme and tickets.",
@@ -601,12 +629,26 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-16"
  },
+ "1cf234d84f32": {
+  "description": "Classical music at hr-Sendesaal, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "1e7e9cc5e83e": {
   "description": "Business event at Gutenberg Digital Hub, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
   "last_seen": "2026-10-01"
+ },
+ "1eb568e6b062": {
+  "description": "Tech event at Microsoft, Frankfurter Messeturm, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "1ee11f98bccc": {
   "description": "Event at Restaurant Francis, Frankfurt. See the organiser's page for programme and tickets.",
@@ -620,7 +662,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "1f852cf8dbd8": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -641,7 +683,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "20335e736e07": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -655,7 +697,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "20ad23db53aa": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -669,7 +711,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "214245f16311": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -697,7 +739,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "22c0b67b3e33": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -711,14 +753,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "23268b5e0c5d": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2363785e53f2": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -788,7 +830,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "267d7e9caf58": {
   "description": "Concert at Harmonie Filmtheater, Frankfurt. See the organiser's page for programme and tickets.",
@@ -802,7 +844,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "26ed35cb2a2b": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -844,7 +886,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "2827b97d6b42": {
+  "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "284fd1584787": {
   "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -893,14 +942,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2a0aa87cda3a": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2a41b88359a0": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -914,7 +963,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2ac1cb40a57b": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -928,7 +977,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2adbd5f0139b": {
   "description": "Business event at NICO’S KITCHEN, Frankfurt. See the organiser's page for programme and tickets.",
@@ -942,7 +991,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2c13eb037392": {
   "description": "Tech event at Microsoft, Frankfurter Messeturm, Frankfurt. See the organiser's page for programme and tickets.",
@@ -956,14 +1005,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2cb1e8074a5a": {
   "description": "Classical music at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2cf57484fd69": {
   "description": "Event at Café Alina, Frankfurt. See the organiser's page for programme and tickets.",
@@ -991,28 +1040,35 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2ebe67a5ef94": {
   "description": "Classical music at Alte Oper Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2f0b55950363": {
   "description": "Exhibition at Museum Wiesbaden, on until 21 Feb 2027.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "2f70e9ecc5ef": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "2f7d23d99022": {
+  "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "305a0f47766d": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1033,7 +1089,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "31ea7c6e9654": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1047,7 +1103,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "338aac8e1d09": {
   "description": "Event at Freigut Frankfurt | Summer Lounge, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1068,14 +1124,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "33b41ccbad5c": {
   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "34681ccda2d9": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1105,6 +1161,13 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-16"
  },
+ "359e43d1ee4d": {
+  "description": "Exhibition at Museum Wiesbaden, on until 28 Feb 2027.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "3692f8379246": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -1124,7 +1187,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "37f9551ff22d": {
   "description": "Classical music at hr-Sendesaal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1147,6 +1210,13 @@
   "created": "2026-10-05",
   "last_seen": "2026-11-02"
  },
+ "38d0b2546548": {
+  "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "38db4e2845ac": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -1166,21 +1236,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3968cfcf5321": {
   "description": "Concert at KUZ Kulturzentrum Mainz – KUZ, Werkhalle (EG), Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "39d249bfb68d": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "39ddcf9ad5dc": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1194,7 +1264,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3a8fce20383b": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1208,7 +1278,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3b29f2a43dab": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1229,7 +1299,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3b86627eac3e": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1250,7 +1320,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3c417f51c74a": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1278,7 +1348,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "3d8669e43f34": {
+  "description": "Classical music at Staatstheater Darmstadt – Kleines Haus, Darmstadt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "3debd6a69efd": {
   "description": "Event at TBA, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1313,14 +1390,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3f590db23605": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3fdbe0d20fdf": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1341,28 +1418,28 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "3ff4eaaf4703": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4017afcf2346": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "40d110d30023": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "413576ea5810": {
   "description": "Tech event at SAALBAU Titus Forum, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1376,14 +1453,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4182aa208d52": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "41c9ef4f0377": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1404,14 +1481,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4208b1193e4b": {
   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "426d4ca89fba": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1432,7 +1509,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "430cffb8e0fb": {
+  "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "43330c7156f4": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1453,14 +1537,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "43cf9038275a": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4437686f385d": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1488,7 +1572,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "46b2b9813360": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -1502,7 +1586,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4701437bbdc6": {
   "description": "Concert at pastel, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1530,21 +1614,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "47b883640f31": {
   "description": "Concert at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "48186d2fb483": {
   "description": "Classical music at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "483c0dc405b3": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1586,7 +1670,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4992d4591f6c": {
   "description": "Business event at Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1600,7 +1684,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "49be355e39ca": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1614,14 +1698,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "49ea32326aaf": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4a36acb9ec65": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1637,6 +1721,13 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-09"
  },
+ "4a58ae54daba": {
+  "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "4b69354960fe": {
   "description": "Concert at Das Wohnzimmer - Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -1649,14 +1740,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4bb531289ec3": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4bb6f46e3e49": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1670,7 +1761,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4cd28ca316ce": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1684,14 +1775,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4d30c039d7bf": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4d4f76cc2426": {
   "description": "Event at Fridas Cafe, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1705,21 +1796,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4d65ff1eb097": {
   "description": "Business event at Edel, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4d77d00dbc8f": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4d837521393f": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1740,7 +1831,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4dbdff62e015": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1761,14 +1852,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4eb69dc2a804": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4eea34a89ba0": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1782,7 +1873,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "4ef66dcecc69": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -1831,14 +1922,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "51652bb04d69": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "51715dd40c1b": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1852,7 +1943,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "51e317119c55": {
   "description": "Event at French Bento Bar, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1866,7 +1957,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "52b951c3ae2a": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1887,7 +1978,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "52ef12207c37": {
   "description": "Classical music at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -1915,7 +2006,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "54bcf25040ed": {
   "description": "Business event at Villa Bonn - Frankfurter Gesellschaft für Handel Industrie und Wissenschaft e.V., Frankfurt. See the organiser's page for programme and tickets.",
@@ -1936,7 +2027,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "55e6392a91b1": {
   "description": "Classical music at Hessisches Staatstheater – Foyer Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -1957,7 +2048,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "5880a4f5af90": {
   "description": "Business event at The Florentin by Althoff Collection, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2013,7 +2104,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "59ff7c579aef": {
   "description": "Concert at GOOSE Gourmet Catering Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2034,7 +2125,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "5c2b230ff15a": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2042,6 +2133,13 @@
   "source": "template",
   "created": "2026-11-23",
   "last_seen": "2026-11-23"
+ },
+ "5c33aba7dac8": {
+  "description": "Tech event at TBA, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "5cddc9760242": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2062,7 +2160,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "5d3ce5e52cb0": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2083,7 +2181,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "5ea5462fd3e8": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2104,7 +2202,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "600f8821efbd": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2132,14 +2230,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "60f1b261b8b8": {
   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6141cf27b535": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -2153,14 +2251,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "61a718a62642": {
   "description": "Classical music at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "61dcf66ec975": {
   "description": "Business event at Restaurant of the Day, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2202,14 +2300,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "65197da9eb68": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6569d0f8075d": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2223,7 +2321,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "65c2fa80ad6a": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2244,7 +2342,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "666205c05ed2": {
   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2259,6 +2357,13 @@
   "source": "template",
   "created": "2026-09-27",
   "last_seen": "2026-11-02"
+ },
+ "66bd63aa1e1c": {
+  "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "66bfd940e012": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2286,21 +2391,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "67d74ce71b3f": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "67f9a8908ebe": {
   "description": "Classical music at Staatstheater Mainz – Kleines Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "68c3a5f7ecc9": {
   "description": "Event at Heimathafen, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2314,28 +2419,28 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "69648e4f0882": {
   "description": "Run at Theodor-Heuss-Brücke, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6993ea7c7304": {
   "description": "Classical music at Staatstheater Darmstadt – Foyer Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "69a02cda4337": {
   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6a187be8936c": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2349,7 +2454,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6af1a649138d": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -2398,14 +2503,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6dbf62746b43": {
   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6deca2d835ab": {
   "description": "Classical music at Hessisches Staatstheater – Großer Ballettsaal, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2440,7 +2545,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6f7bfb3c6e11": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2461,35 +2566,35 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6ff228b90c8d": {
   "description": "Concert at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "6ff23abfdc05": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "701e623884a8": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "70d5a168f611": {
   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "70fbc73240ff": {
   "description": "Tech event at FUTURY - Event Space, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2545,7 +2650,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "728da76849b4": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2559,21 +2664,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "73c23653f433": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "73f1d9f46488": {
   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "740fbb91abb3": {
   "description": "Classical music at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2587,7 +2692,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "74d09f5cd7bc": {
   "description": "Classical music at Hessisches Staatstheater – Caligari FilmBühne, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2617,6 +2722,13 @@
   "created": "2026-09-27",
   "last_seen": "2026-10-01"
  },
+ "7688be299039": {
+  "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "76f5f0e0ba94": {
   "description": "Event at TBA, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -2629,7 +2741,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "77614efd2823": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -2643,7 +2755,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "783ae5e2eb7d": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2671,7 +2783,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7894ce33b4bb": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2680,12 +2792,19 @@
   "created": "2026-11-02",
   "last_seen": "2026-11-02"
  },
+ "78a8d342aeca": {
+  "description": "Tech event at display - Raum für digitale Praxis, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "78b61ddee51b": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "78f18dd8822e": {
   "description": "Classical music at Alte Oper Frankfurt – Albert Mangelsdorff Foyer, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2720,21 +2839,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "79b7c178dd3f": {
   "description": "Run at LC Olympia Wiesbaden Lauftreff, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "79e4ebc95bb2": {
   "description": "Concert at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "79e579394856": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2755,14 +2874,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7a5bf669ecd8": {
   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7a6da4847f91": {
   "description": "Business event at mainhaus Stadthotel Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2792,6 +2911,13 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-09"
  },
+ "7b088ef43adc": {
+  "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "7b10462096b5": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -2804,14 +2930,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7b33a6a233a2": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7b3d1e11a920": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -2825,7 +2951,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7b95e64bb37d": {
   "description": "Concert at KUZ Kulturzentrum Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -2839,7 +2965,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7bf02e3d6fb6": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2867,14 +2993,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7c7ab8e793a7": {
   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7c810baabcc0": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2916,7 +3042,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7eee07b2bde0": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2930,14 +3056,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7f745327dcec": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "7f88e3dd0e9d": {
   "description": "Classical music at Oper Frankfurt – Dondorf-Druckerei, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2951,7 +3077,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "7fdfb8b51dee": {
+  "description": "Event at PRACHT, Frankfurt, from 2026-12-17 to 2026-12-18. See the organiser's page for details.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "801b2f4f416d": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2972,14 +3105,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "80d5c8fb6962": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "80eec57932c6": {
   "description": "Tech event at Meliá Frankfurt City, Frankfurt. See the organiser's page for programme and tickets.",
@@ -2993,7 +3126,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8388205e8744": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3014,7 +3147,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "83e9cb67decb": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3028,7 +3161,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "848be01a240f": {
   "description": "Business event at ZDSK - Zentrum für deutsche Sprache und Kultur & TANDEM Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3049,14 +3182,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "857c66e149ce": {
   "description": "Event at Paul & Tim, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8603d97a8df1": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3064,6 +3197,13 @@
   "source": "template",
   "created": "2026-10-12",
   "last_seen": "2026-11-30"
+ },
+ "862be5524421": {
+  "description": "Event at Paulskirche, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "86c4b290e728": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3105,7 +3245,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-12-14"
  },
  "884648f05ad3": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3168,7 +3308,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "89b15dd10619": {
   "description": "Classical music at Staatstheater Darmstadt – Foyer Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
@@ -3203,7 +3343,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8b76c392346f": {
   "description": "Classical music at hr-Sendesaal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3231,7 +3371,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8c48fa864800": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3259,7 +3399,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8cfaaa68c29d": {
   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3287,7 +3427,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8d85efa604d1": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3308,7 +3448,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "8d9b92364455": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3406,7 +3546,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "90a3aa782623": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3434,7 +3574,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-12-14"
  },
  "916248b9d519": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3448,7 +3588,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "919679ba5793": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3518,14 +3658,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "93e1c90f9e95": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "93ebf3cee69f": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3546,28 +3686,28 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "949a9f28587d": {
   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "94b33578ad10": {
   "description": "Classical music at Staatstheater Mainz – U17, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9576bcf9a7c0": {
   "description": "Concert at Alte Oper Frankfurt – Liszt Salon, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "95baaf04f31c": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3588,7 +3728,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9759825fba4f": {
   "description": "Business event at ibis Styles Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -3602,7 +3742,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "978788c786c8": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3651,7 +3791,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "981265b9e45d": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3665,7 +3805,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "984430e26eb6": {
   "description": "Classical music at Alte Oper Frankfurt – Deutsches Architekturmuseum, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3674,12 +3814,19 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-16"
  },
+ "986ba942c885": {
+  "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "98bf6937510c": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "98d74c1bfb00": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3714,7 +3861,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9a2656b5d823": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3770,7 +3917,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9c43b804ac42": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3784,7 +3931,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9cc125144769": {
   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3805,21 +3952,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9cfc0d876d0b": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9d8f914d676b": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "9dcb4df66944": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3882,7 +4029,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a016e45b50cb": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3917,7 +4064,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a19a2390c05e": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -3931,14 +4078,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a1f2764503ee": {
   "description": "Classical music at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a244b6c41f72": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -3947,12 +4094,19 @@
   "created": "2026-10-05",
   "last_seen": "2026-11-30"
  },
+ "a27c8e2041ef": {
+  "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "a29caa3c6319": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a2e64e75609d": {
   "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -3966,14 +4120,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a3cfd4934666": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a416660cabe6": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -4050,14 +4204,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a6c4892e953f": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a77d60425032": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4071,7 +4225,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a7d48546726d": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4113,14 +4267,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "a94574382bda": {
   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "aa1d8a8aaa36": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4176,56 +4330,56 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "abf4addacc4d": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ac01a44346e9": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ac0ebb4c97df": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "adbbfe44dd72": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "adc075770f5d": {
   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "adea80d76cf3": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ae7dfaffc99c": {
   "description": "Classical music at Hessisches Staatstheater – Großer Ballettsaal, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "af1a2b9bf860": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4239,14 +4393,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "afd556fc7c0a": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b0269b4e39ae": {
   "description": "Tech event at Moody's, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4267,28 +4421,28 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b0cba30a0825": {
   "description": "Event at KUZ Kulturzentrum Mainz – KUZ, Werkhalle (EG), Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b0d96b0a1a51": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b1556cb92217": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b15871fa39d1": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4316,7 +4470,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b229b70eb72d": {
   "description": "Event at Barry's Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4344,7 +4498,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b282d613ebf4": {
   "description": "Concert at KUZ Kulturzentrum Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -4358,7 +4512,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b2cf35cc844a": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4372,7 +4526,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b399738bc8e2": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4380,6 +4534,13 @@
   "source": "template",
   "created": "2026-11-16",
   "last_seen": "2026-11-16"
+ },
+ "b4040540c902": {
+  "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "b480d56fb665": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -4414,7 +4575,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b5737fe5e0ad": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4428,7 +4589,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b5ef749f1bea": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -4442,7 +4603,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b63f4e22cfed": {
   "description": "Event at pastel, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4463,7 +4624,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b6faaf3e010f": {
   "description": "Business event at The Squaire, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4477,7 +4638,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "b7a410598a43": {
   "description": "Classical music at Staatstheater Darmstadt – Foyer Kammerspiele, Darmstadt. See the organiser's page for programme and tickets.",
@@ -4512,7 +4673,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "bacfc6c5d608": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4526,7 +4687,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "bb0d1f9331c8": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4542,6 +4703,13 @@
   "created": "2026-09-29",
   "last_seen": "2026-11-16"
  },
+ "bb1e151f8939": {
+  "description": "Classical music at Alte Oper Frankfurt – Albert Mangelsdorff Foyer, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "bbcfe42bae9a": {
   "description": "Event at Beim Budiker, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -4554,7 +4722,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "bc4b53eb14d2": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4568,7 +4736,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "bd0219c49990": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4582,7 +4750,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "bd22e6c3d626": {
   "description": "Business event at Design Offices Frankfurt Wiesenhüttenplatz, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4603,28 +4771,28 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "bf9b6ac1b3f0": {
   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c0552d6a20eb": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c062447c79a7": {
   "description": "Concert at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c06411c6ce2e": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4638,7 +4806,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c0b6766ee2f1": {
   "description": "Classical music at Hessisches Staatstheater – Foyer Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -4666,14 +4834,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c178ec7e9849": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c1a79289bb2b": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -4694,7 +4862,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c2344c5b3e97": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4722,7 +4890,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c2ed02ea9b28": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -4736,7 +4904,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c330565c0ae6": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4792,7 +4960,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "c60972c63f4c": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -4857,12 +5025,26 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-02"
  },
+ "c98bb324674f": {
+  "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "c9a8bc5d3028": {
   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "c9aa34bed5df": {
+  "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "c9d2734ccca1": {
   "description": "Event at Rue 27 Café, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4918,7 +5100,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "cb9a248de3c3": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4932,7 +5114,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "cc7c9af31f7f": {
   "description": "Event at byte5 GmbH, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4974,7 +5156,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "cd871463be2f": {
   "description": "Classical music at Alte Oper Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -4995,7 +5177,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ce1c9d105e46": {
   "description": "Exhibition at Museum Wiesbaden, on until 3 Oct 2026.",
@@ -5009,7 +5191,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "cf12169b71ae": {
   "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -5030,14 +5212,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "cf73e57efaa2": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "cff66cb693a9": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -5065,14 +5247,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d115eaf6de74": {
   "description": "Classical music at Staatstheater Mainz – Kleines Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d13fb1237d40": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5086,14 +5268,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d284e2be5722": {
   "description": "Classical music at Oper Frankfurt – Holzfoyer, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d301e96eb8df": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -5101,6 +5283,13 @@
   "source": "template",
   "created": "2026-10-12",
   "last_seen": "2026-11-16"
+ },
+ "d3995cd9bdd8": {
+  "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "d399f3bbdf22": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5163,21 +5352,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d6509ca00786": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d66e69827f58": {
   "description": "Classical music at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d69b7a79edee": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5212,7 +5401,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d76fa253b257": {
   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5240,14 +5429,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d98950c54526": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d9926440ad12": {
   "description": "Event at Hilton Frankfurt Flughafen, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5261,7 +5450,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "d9ca8cf399b0": {
   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5275,7 +5464,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "da0e2a8a9cc1": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -5284,6 +5473,13 @@
   "created": "2026-11-16",
   "last_seen": "2026-11-16"
  },
+ "da6e801bcadf": {
+  "description": "Event at TBA, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "da7ae97bedbd": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -5291,12 +5487,26 @@
   "created": "2026-09-27",
   "last_seen": "2026-11-09"
  },
+ "dae0d327d68f": {
+  "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "db53e2c45977": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
   "last_seen": "2026-10-05"
+ },
+ "dbccd9dc1cf4": {
+  "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "dc3741d0b3d7": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5310,7 +5520,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "dc74ecda1c26": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5338,7 +5548,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "dce42cffa8f6": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -5387,14 +5597,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ddb0624e92d1": {
   "description": "Classical music at Alte Oper Frankfurt – Albert Mangelsdorff Foyer, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ddd9ff95be5f": {
   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -5422,7 +5632,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "de59d423e11b": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -5443,7 +5653,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "deef99429c88": {
   "description": "Event at Frankfurter PresseClub e.V., Frankfurt. See the organiser's page for programme and tickets.",
@@ -5478,7 +5688,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e029be30bde2": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5492,7 +5702,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e05b69ad7e5b": {
   "description": "Business event at HUB31 Technologie- und Gründerzentrum, Darmstadt. See the organiser's page for programme and tickets.",
@@ -5506,21 +5716,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e0812d563347": {
   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e08332e74d62": {
   "description": "Classical music at Hessisches Staatstheater – Foyer Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e0bd205e0864": {
   "description": "Classical music at Staatstheater Mainz – U17, Mainz. See the organiser's page for programme and tickets.",
@@ -5548,14 +5758,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e11eb687e34a": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e11ffbdf02bd": {
   "description": "Business event at IHK Frankfurt am Main, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5576,21 +5786,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e253d11a1201": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e2f64520a866": {
   "description": "Exhibition at Museum Wiesbaden, on until 4 Apr 2027.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e3092c9f9973": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5604,21 +5814,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e32ea14b6e2f": {
   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e35dc2a5c4b6": {
   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e3812776f1a4": {
   "description": "Classical music at St. Ignaz Kirche, Mainz. See the organiser's page for programme and tickets.",
@@ -5639,7 +5849,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e42f3742d42a": {
   "description": "Business event at FUTURY - Event Space, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5660,7 +5870,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e57a029aaeab": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
@@ -5688,7 +5898,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e6c5822b11c5": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5709,7 +5919,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "e7c5f84b343e": {
   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5765,21 +5975,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ea814268b202": {
   "description": "Classical music at Oper Frankfurt – Bockenheimer Depot, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "eb353dc8633a": {
   "description": "Classical music at Alte Oper Frankfurt – Albert Mangelsdorff Foyer, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "eb45534a414c": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5793,14 +6003,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
+ },
+ "eb7fee2b5967": {
+  "description": "Tech event at Microsoft, Frankfurter Messeturm, Frankfurt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
  },
  "eb9cde178fba": {
   "description": "Classical music at Alte Oper Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ec78149ac779": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5821,7 +6038,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ed2669db5ab6": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5884,21 +6101,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "eeea59583986": {
   "description": "Exhibition at Museum Wiesbaden, on until 25 Apr 2027.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ef44d5524ddb": {
   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ef464f9d4744": {
   "description": "Business event at Fissler Store, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5926,7 +6143,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "efa33fc3732b": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -5970,6 +6187,13 @@
   "created": "2026-11-01",
   "last_seen": "2026-11-23"
  },
+ "f253a7752dfe": {
+  "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
+  "title_en": "",
+  "source": "template",
+  "created": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
  "f269c2e440e6": {
   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
@@ -5982,7 +6206,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f2e522a58063": {
   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -6017,21 +6241,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f471f3734ccc": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f4fe7a929698": {
   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f5405b5403f3": {
   "description": "Business event at Frankfurt School of Finance & Management, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6066,21 +6290,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f643d65a3fca": {
   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f69811e791eb": {
   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f6a3fb2948b7": {
   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
@@ -6101,21 +6325,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f7b9c053c494": {
   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f7c97ce6b279": {
   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f7cd53685e77": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -6129,14 +6353,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f7ddab7a53ae": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f7e0e6c124a2": {
   "description": "Event at Metropol am Dom - Restaurant, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6150,14 +6374,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f83855efc670": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f83f81462e07": {
   "description": "Classical music at Hessisches Staatstheater – Kunsthaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -6171,14 +6395,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-09-27",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f8d7c6819a18": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f8f18b8e26e1": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6199,14 +6423,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f9aa1a73b8d7": {
   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "f9c083995430": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6234,21 +6458,21 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fb8cc3f83979": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fb978bf85752": {
   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fba3a6857ded": {
   "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6262,7 +6486,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-30",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fc0afa50737a": {
   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6297,7 +6521,7 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-09",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fd2dcdf41aad": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6325,14 +6549,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fdfa605fdf36": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-26",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fe2160159368": {
   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
@@ -6346,14 +6570,14 @@
   "title_en": "",
   "source": "template",
   "created": "2026-10-12",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "fee39ecc6de4": {
   "description": "Classical music at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ff5109b8742b": {
   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
@@ -6367,13 +6591,13 @@
   "title_en": "",
   "source": "template",
   "created": "2026-11-16",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "ffac59865269": {
   "description": "Classical music at Rheingoldhalle Mainz, Mainz. See the organiser's page for programme and tickets.",
   "title_en": "",
   "source": "template",
   "created": "2026-11-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  }
 }
