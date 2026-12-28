@@ -1,5 +1,5 @@
 {
- "last_updated": "Mon 21 Dec 2026, 13:31 (Berlin time)",
+ "last_updated": "Mon 28 Dec 2026, 14:52 (Berlin time)",
  "events": [
   {
    "title": "Max und mini — Studienausstellung",
@@ -266,57 +266,6 @@
    "origin": "scraper:english_theatre"
   },
   {
-   "title": "Frankfurter Weihnachtsmarkt",
-   "title_en": "Frankfurt Christmas Market",
-   "category": "festival",
-   "date": "2026-11-23",
-   "time": "10:00",
-   "venue": "Römerberg & Innenstadt",
-   "city": "Frankfurt",
-   "address": "Römerberg, 60311 Frankfurt am Main",
-   "description": "Frankfurt's big Christmas market on the Römerberg and surrounding squares; opening evening on 23 Nov with tower brass from 18:00. Mon–Sat 10–21, Sun 11–21.",
-   "price": "",
-   "url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
-   "source": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt",
-   "english": false,
-   "end_date": "2026-12-22",
-   "id": "d6acde0bc402"
-  },
-  {
-   "title": "Sternschnuppenmarkt",
-   "title_en": "Shooting Star Christmas Market",
-   "category": "festival",
-   "date": "2026-11-24",
-   "time": "10:30",
-   "venue": "Schlossplatz / Marktkirche",
-   "city": "Wiesbaden",
-   "address": "Schlossplatz, 65183 Wiesbaden",
-   "description": "Wiesbaden's 'shooting star' Christmas market with 100+ stalls around the Marktkirche, lit lilies, a Ferris wheel on Mauritiusplatz and a children's market on Luisenplatz. Mon–Thu 10:30–21, Fri–Sat 10:30–21:30, Sun 12–21.",
-   "price": "",
-   "url": "https://tourismus.wiesbaden.de/erleben/events/stadtevents/sternschnuppenmarkt",
-   "source": "https://tourismus.wiesbaden.de/erleben/events/stadtevents/sternschnuppenmarkt",
-   "english": false,
-   "end_date": "2026-12-23",
-   "id": "08677e29ca13"
-  },
-  {
-   "title": "Mainzer Weihnachtsmarkt",
-   "title_en": "Mainz Christmas Market",
-   "category": "festival",
-   "date": "2026-11-26",
-   "time": "11:00",
-   "venue": "Domplatz",
-   "city": "Mainz",
-   "address": "Domplatz, 55116 Mainz",
-   "description": "Historic Christmas market in front of Mainz Cathedral (closes 19:00 on 23 Dec).",
-   "price": "",
-   "url": "https://www.mainz.de/angebote-entdecken/freizeit/feste-und-veranstaltungen/weihnachtsmarkt",
-   "source": "https://www.mainz.de/angebote-entdecken/freizeit/feste-und-veranstaltungen/weihnachtsmarkt",
-   "english": false,
-   "end_date": "2026-12-23",
-   "id": "eeb896a76dbd"
-  },
-  {
    "title": "SurFace: Über Haut",
    "title_en": "",
    "category": "art",
@@ -353,95 +302,21 @@
    "origin": "scraper:museum_wiesbaden"
   },
   {
-   "title": "Hänsel und Gretel",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-21",
-   "time": "10:00",
-   "venue": "Hessisches Staatstheater – Großes Haus",
-   "city": "Wiesbaden",
-   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
-   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "16 – 116 €",
-   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18011",
-   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2026-12/haensel-und-gretel/2218/",
-   "english": false,
-   "id": "788023548bd6",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "10:00",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18011"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18012"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18013"
-    },
-    {
-     "date": "2027-01-02",
-     "time": "18:00",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18014"
-    }
-   ],
-   "origin": "scraper:staatstheater_wiesbaden"
-  },
-  {
    "title": "WIESBADEN ON ICE - Eisstockschießen",
    "title_en": "",
    "category": "music",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "time": "10:00",
    "venue": "Kurhaus Wiesbaden",
    "city": "Wiesbaden",
    "address": "Kurhausplatz 1, 65189 Wiesbaden",
    "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-21-Dezember-2026-Kurhaus-Wiesbaden/Bg557LW",
+   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-28-Dezember-2026-Kurhaus-Wiesbaden/6Wyvm1R",
    "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
    "english": false,
    "id": "465b2ed898ba",
    "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-21-Dezember-2026-Kurhaus-Wiesbaden/Bg557LW"
-    },
-    {
-     "date": "2026-12-22",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-22-Dezember-2026-Kurhaus-Wiesbaden/W9NbJLg"
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-23-Dezember-2026-Kurhaus-Wiesbaden/xHX8J3Y"
-    },
-    {
-     "date": "2026-12-24",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-24-Dezember-2026-Kurhaus-Wiesbaden/BxFDgqG"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-25-Dezember-2026-Kurhaus-Wiesbaden/FFzdsQH"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-26-Dezember-2026-Kurhaus-Wiesbaden/c199jjN"
-    },
-    {
-     "date": "2026-12-27",
-     "time": "10:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/WIESBADEN-ON-ICE-Eisstockschiessen-am-27-Dezember-2026-Kurhaus-Wiesbaden/BSrntFP"
-    },
     {
      "date": "2026-12-28",
      "time": "10:00",
@@ -486,450 +361,35 @@
    "origin": "scraper:termine_kurhaus"
   },
   {
-   "title": "Sky Night (UA)",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-21",
-   "time": "10:30",
-   "venue": "Staatstheater Mainz – U17",
-   "city": "Mainz",
-   "address": "Gutenbergplatz 7, 55116 Mainz",
-   "description": "Classical music at Staatstheater Mainz – U17, Mainz. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21390",
-   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanz-26-27/sky-night-ua",
-   "english": false,
-   "id": "04b631afd69e",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21390"
-    },
-    {
-     "date": "2027-01-10",
-     "time": "18:00",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21398"
-    },
-    {
-     "date": "2027-01-11",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21391"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21392"
-    },
-    {
-     "date": "2027-01-20",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21393"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21394"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "11:00",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21397"
-    },
-    {
-     "date": "2027-02-03",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21395"
-    },
-    {
-     "date": "2027-02-18",
-     "time": "10:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21396"
-    }
-   ],
-   "origin": "scraper:staatstheater_mainz"
-  },
-  {
-   "title": "Boulderkids, fünf bis sechs Jahre, BK-151",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "15:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15677",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "67d74ce71b3f",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15677"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Boulderkids, sieben bis zehn Jahre, BK-152",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "15:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15678",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "523b55763086",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15678"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Zauberflöte - für die ganze Familie",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-21",
-   "time": "16:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=168264&eventId=281470",
-   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
-   "english": false,
-   "id": "c178ec7e9849",
-   "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "Boulderkids, elf bis vierzehn Jahre, BK-172",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "17:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15680",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "fb8cc3f83979",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15680"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Boulderkids, sieben bis zehn Jahre, BK-171",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "17:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15679",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "e1070eee5913",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15679"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Boulderkids, elf bis vierzehn Jahre, BK-191",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15681",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "b5aa7db61907",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15681"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Boulderteens, vierzehn bis siebzehn Jahre, BT-191",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15682",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "ac01a44346e9",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15682"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
    "title": "Flavio",
    "title_en": "",
    "category": "classical",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "time": "19:00",
    "venue": "Oper Frankfurt – Bockenheimer Depot",
    "city": "Frankfurt",
    "address": "Carlo-Schmid-Platz 1, 60325 Frankfurt am Main",
    "description": "Classical music at Oper Frankfurt – Bockenheimer Depot, Frankfurt. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16224&languages=de",
-   "source": "https://oper-frankfurt.de/de/spielplan/flavio/?id_datum=4861",
+   "url": "https://oper-frankfurt.de/de/spielplan/flavio/?id_datum=4863",
+   "source": "https://oper-frankfurt.de/de/spielplan/flavio/?id_datum=4863",
    "english": false,
    "id": "ea814268b202",
    "dates": [
     {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16224&languages=de"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16230&languages=de"
-    },
-    {
      "date": "2026-12-28",
      "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16231&languages=de"
+     "url": "https://oper-frankfurt.de/de/spielplan/flavio/?id_datum=4863"
     },
     {
      "date": "2026-12-30",
      "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16232&languages=de"
+     "url": "https://oper-frankfurt.de/de/spielplan/flavio/?id_datum=4864"
     },
     {
      "date": "2027-01-02",
      "time": "18:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16233&languages=de"
+     "url": "https://oper-frankfurt.de/de/spielplan/flavio/?id_datum=4865"
     },
     {
      "date": "2027-01-06",
@@ -950,285 +410,27 @@
    "origin": "scraper:oper_frankfurt"
   },
   {
-   "title": "Un ballo in maschera",
+   "title": "Völkerball - A Tribute To Rammstein",
    "title_en": "",
-   "category": "classical",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "venue": "Oper Frankfurt – Opernhaus",
-   "city": "Frankfurt",
-   "address": "Willy-Brandt-Platz 1, 60311 Frankfurt am Main",
-   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16134&languages=de",
-   "source": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/?id_datum=4846",
-   "english": false,
-   "id": "dce1b05af4ab",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16134&languages=de"
-    },
-    {
-     "date": "2026-12-27",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16135&languages=de"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/?id_datum=4848"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "19:30",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16136&languages=de"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16137&languages=de"
-    },
-    {
-     "date": "2027-01-15",
-     "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16138&languages=de"
-    },
-    {
-     "date": "2027-01-24",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16139&languages=de"
-    },
-    {
-     "date": "2027-01-30",
-     "time": "19:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16140&languages=de"
-    }
-   ],
-   "origin": "scraper:oper_frankfurt"
-  },
-  {
-   "title": "Youngsters| 11–14 Jahre | YT-191",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15937",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "a6c4892e953f",
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-01-15",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-01-18",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-01-22",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-01-25",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-01-29",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-01",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-05",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-08",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-12",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-15",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-19",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    },
-    {
-     "date": "2027-02-22",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15937"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "9. Sinfonie Antonín Dvořáks",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-21",
+   "category": "music",
+   "date": "2026-12-28",
    "time": "20:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=168265&eventId=281471",
-   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
-   "english": false,
-   "id": "515e31569d63",
-   "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "Antonín Dvořák, 9. Sinfonie - \"Aus der Neuen Welt\" sowie P. Tschaikowski, \"Romeo und Julia\" - Ouvertüre",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-21",
-   "time": "20:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/Anton-n-Dvo-k-9-Sinfonie-Aus-der-Neuen-Welt-sowie-P-Tschaikowski-Romeo-und-Julia-Ouvertuere-am-21-Dezember-2026-Kurhaus-Wiesbaden/bjTpqym",
-   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
-   "english": false,
-   "id": "43cf9038275a",
-   "origin": "scraper:termine_kurhaus"
-  },
-  {
-   "title": "Boulderkids, fünf bis sechs Jahre, BK-251",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-22",
-   "time": "15:00",
-   "venue": "Boulderwelt Frankfurt",
+   "venue": "Batschkapp",
    "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
+   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "https://plus.boulderwelt.de/event/15683",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "url": "https://www.batschkapp.net/events/voelkerball-a-tribute-to-rammstein-frankfurt-batschkapp-2026-12-28-200000",
+   "source": "https://www.batschkapp.net/batschkapp",
    "english": false,
-   "id": "6d8ff7767910",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15683"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15683"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15683"
-    },
-    {
-     "date": "2027-02-02",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15683"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15683"
-    },
-    {
-     "date": "2027-02-16",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15683"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Boulderkids, sieben bis zehn Jahre, BK-252",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-22",
-   "time": "15:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15684",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "8c3b15045631",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15684"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15684"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15684"
-    },
-    {
-     "date": "2027-02-02",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15684"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15684"
-    },
-    {
-     "date": "2027-02-16",
-     "time": "15:00",
-     "url": "https://plus.boulderwelt.de/event/15684"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
+   "id": "b0d96b0a1a51",
+   "origin": "scraper:batschkapp"
   },
   {
    "title": "Bambiniclub (4–8 Jahre)",
    "title_en": "",
    "category": "climbing",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "time": "17:00",
    "venue": "Wiesbadener Nordwand",
    "city": "Wiesbaden",
@@ -1241,16 +443,6 @@
    "id": "b258965dae88",
    "dates": [
     {
-     "date": "2026-12-22",
-     "time": "17:00",
-     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
-    },
-    {
-     "date": "2026-12-23",
-     "time": "16:00",
-     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
-    },
-    {
      "date": "2026-12-29",
      "time": "17:00",
      "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
@@ -1258,11 +450,6 @@
     {
      "date": "2026-12-30",
      "time": "16:00",
-     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
-    },
-    {
-     "date": "2027-01-01",
-     "time": "15:00",
      "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
     },
     {
@@ -1399,113 +586,35 @@
      "date": "2027-02-19",
      "time": "15:00",
      "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "17:00",
+     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "16:00",
+     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "16:00",
+     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "15:00",
+     "url": "https://nordwand.store/produkt/bambiniclub-4-8-jahre/"
     }
    ],
    "origin": "scraper:nordwand_wiesbaden"
   },
   {
-   "title": "Boulderkids, elf bis vierzehn Jahre, BK-272",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-22",
-   "time": "17:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15686",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "2a0aa87cda3a",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15686"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15686"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15686"
-    },
-    {
-     "date": "2027-02-02",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15686"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15686"
-    },
-    {
-     "date": "2027-02-16",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15686"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Boulderkids, sieben bis zehn Jahre, BK-271",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-22",
-   "time": "17:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15685",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "032620fdb052",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15685"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15685"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15685"
-    },
-    {
-     "date": "2027-02-02",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15685"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15685"
-    },
-    {
-     "date": "2027-02-16",
-     "time": "17:00",
-     "url": "https://plus.boulderwelt.de/event/15685"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
    "title": "DAV Waldläufer trail run",
    "title_en": "",
    "category": "running",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "time": "18:30",
    "venue": "DAV Wiesbaden Waldläufer",
    "city": "Wiesbaden",
@@ -1518,11 +627,6 @@
    "id": "badfd98cb0ff",
    "dates": [
     {
-     "date": "2026-12-22",
-     "time": "18:30",
-     "url": "https://www.dav-wiesbaden.de/gruppen/waldlaeufer"
-    },
-    {
      "date": "2026-12-29",
      "time": "18:30",
      "url": "https://www.dav-wiesbaden.de/gruppen/waldlaeufer"
@@ -1561,81 +665,20 @@
      "date": "2027-02-16",
      "time": "18:30",
      "url": "https://www.dav-wiesbaden.de/gruppen/waldlaeufer"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "18:30",
+     "url": "https://www.dav-wiesbaden.de/gruppen/waldlaeufer"
     }
    ],
    "origin": "scraper:dav_waldlaeufer"
   },
   {
-   "title": "Frankfurt w/ Thea",
-   "title_en": "",
-   "category": "general",
-   "date": "2026-12-22",
-   "time": "18:30",
-   "venue": "Metropol am Dom - Restaurant",
-   "city": "Frankfurt",
-   "address": "Metropol am Dom - Restaurant, Weckmarkt 15, 60311 Frankfurt am Main-Innenstadt I, Deutschland",
-   "description": "Event at Metropol am Dom - Restaurant, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://lu.ma/y1gip6yp",
-   "source": "https://lu.ma/frankfurt",
-   "english": false,
-   "id": "05d59ed4e2fb",
-   "origin": "scraper:luma"
-  },
-  {
-   "title": "Boulderteens, vierzehn bis siebzehn Jahre, BT-291",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-22",
-   "time": "19:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/15687",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "4eb69dc2a804",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15687"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15687"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15687"
-    },
-    {
-     "date": "2027-02-02",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15687"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15687"
-    },
-    {
-     "date": "2027-02-16",
-     "time": "19:00",
-     "url": "https://plus.boulderwelt.de/event/15687"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
    "title": "MeenzRunners social run",
    "title_en": "",
    "category": "running",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "time": "19:00",
    "venue": "Theodor-Heuss-Brücke",
    "city": "Mainz",
@@ -1648,11 +691,6 @@
    "id": "69648e4f0882",
    "dates": [
     {
-     "date": "2026-12-22",
-     "time": "19:00",
-     "url": "https://www.strava.com/clubs/MeenzRunners"
-    },
-    {
      "date": "2026-12-29",
      "time": "19:00",
      "url": "https://www.strava.com/clubs/MeenzRunners"
@@ -1691,6 +729,11 @@
      "date": "2027-02-16",
      "time": "19:00",
      "url": "https://www.strava.com/clubs/MeenzRunners"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "19:00",
+     "url": "https://www.strava.com/clubs/MeenzRunners"
     }
    ],
    "origin": "scraper:meenzrunners"
@@ -1699,7 +742,7 @@
    "title": "Tuesday Night Run",
    "title_en": "",
    "category": "running",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "time": "19:00",
    "venue": "Kelly's Irish Pub",
    "city": "Mainz",
@@ -1712,11 +755,6 @@
    "id": "11ae2dd82734",
    "dates": [
     {
-     "date": "2026-12-22",
-     "time": "19:00",
-     "url": "https://www.tuesdaynightrun.club/"
-    },
-    {
      "date": "2026-12-29",
      "time": "19:00",
      "url": "https://www.tuesdaynightrun.club/"
@@ -1755,124 +793,77 @@
      "date": "2027-02-16",
      "time": "19:00",
      "url": "https://www.tuesdaynightrun.club/"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "19:00",
+     "url": "https://www.tuesdaynightrun.club/"
     }
    ],
    "origin": "scraper:tuesday_night_run"
   },
   {
-   "title": "Cuban Christmas",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-22",
-   "time": "19:30",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/Cuban-Christmas-am-22-Dezember-2026-Kurhaus-Wiesbaden/jfQjG91",
-   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
-   "english": false,
-   "id": "1f0087008ff4",
-   "origin": "scraper:termine_kurhaus"
-  },
-  {
    "title": "Die Zauberflöte",
    "title_en": "",
    "category": "classical",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "time": "19:30",
    "venue": "Staatstheater Mainz – Großes Haus",
    "city": "Mainz",
    "address": "Gutenbergplatz 7, 55116 Mainz",
    "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21452",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=20994",
    "source": "https://www.staatstheater-mainz.com/veranstaltungen/oper-26-27/die-zauberflote",
    "english": false,
    "id": "f827f94c5915",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "19:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21452"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "19:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=20994"
-    }
-   ],
    "origin": "scraper:staatstheater_mainz"
   },
   {
-   "title": "Einführungskurs",
+   "title": "Hänsel und Gretel",
    "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-22",
+   "category": "classical",
+   "date": "2026-12-29",
    "time": "19:30",
-   "venue": "Studio Bloc Wiesbaden",
+   "venue": "Hessisches Staatstheater – Großes Haus",
    "city": "Wiesbaden",
-   "address": "Holzstraße 11, 65197 Wiesbaden",
-   "description": "Climbing at Studio Bloc Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://wiesbaden.studiobloc.de/angebote/erwachsene/einfuehrungskurs/",
-   "source": "https://wiesbaden.studiobloc.de/angebote/",
+   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
+   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "16 – 116 €",
+   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18013",
+   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2026-12/haensel-und-gretel/2138/",
    "english": false,
-   "id": "5189202fcd77",
-   "origin": "scraper:studiobloc_wiesbaden"
+   "id": "788023548bd6",
+   "dates": [
+    {
+     "date": "2026-12-29",
+     "time": "19:30",
+     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18013"
+    },
+    {
+     "date": "2027-01-02",
+     "time": "18:00",
+     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18014"
+    }
+   ],
+   "origin": "scraper:staatstheater_wiesbaden"
   },
   {
    "title": "Romeo & Julia – Liebe ist alles",
    "title_en": "",
    "category": "classical",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "time": "19:30",
    "venue": "Alte Oper Frankfurt – Großer Saal",
    "city": "Frankfurt",
    "address": "Opernplatz 1, 60313 Frankfurt am Main",
    "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
    "price": "from €59.99",
-   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76046",
-   "source": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18791",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76054",
+   "source": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
    "english": false,
    "id": "cda14996cf75",
    "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "19:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76046"
-    },
-    {
-     "date": "2026-12-23",
-     "time": "19:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76047"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "14:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76048"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "14:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76050"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "19:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76051"
-    },
-    {
-     "date": "2026-12-27",
-     "time": "14:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76052"
-    },
-    {
-     "date": "2026-12-27",
-     "time": "19:30",
-     "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76053"
-    },
     {
      "date": "2026-12-29",
      "time": "19:30",
@@ -1917,73 +908,27 @@
    "origin": "scraper:alte_oper"
   },
   {
-   "title": "VIVALDI - Die Vier Jahreszeiten | Philharmonie der Solisten | Vladik Otaryan",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-22",
-   "time": "20:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/VIVALDI-Die-Vier-Jahreszeiten-Philharmonie-der-Solisten-Vladik-Otaryan-am-22-Dezember-2026-Kurhaus-Wiesbaden/WwLBg2h",
-   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
-   "english": false,
-   "id": "a012756cc358",
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "time": "20:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/VIVALDI-Die-Vier-Jahreszeiten-Philharmonie-der-Solisten-Vladik-Otaryan-am-22-Dezember-2026-Kurhaus-Wiesbaden/WwLBg2h"
-    },
-    {
-     "date": "2027-02-21",
-     "time": "18:00",
-     "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/VIVALDI-Die-Vier-Jahreszeiten-Philharmonie-der-Solisten-Vladik-Otaryan-am-21-Februar-2027-Kurhaus-Wiesbaden/KC6NDL9"
-    }
-   ],
-   "origin": "scraper:termine_kurhaus"
-  },
-  {
-   "title": "Whiskydenker’s Swing Dong Ding Vs. Absinto Orkestra & Gadjo Horns & Drums",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-22",
-   "time": "20:00",
-   "venue": "Schlachthof Wiesbaden – Kesselhaus",
-   "city": "Wiesbaden",
-   "address": "Murnaustr. 1, 65189 Wiesbaden",
-   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "€19,55",
-   "url": "https://schlachthof-wiesbaden.de/events/whiskydenker-2026",
-   "source": "https://schlachthof-wiesbaden.de/konzert",
-   "english": false,
-   "id": "26addca1c7c9",
-   "origin": "scraper:schlachthof_wiesbaden"
-  },
-  {
    "title": "Boulderspaßtag ab 5 Jahren",
    "title_en": "",
    "category": "climbing",
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "time": "09:00",
    "venue": "Boulderwelt Frankfurt",
    "city": "Frankfurt",
    "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
    "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "https://plus.boulderwelt.de/event/6887",
+   "url": "https://plus.boulderwelt.de/event/6888",
    "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
    "english": false,
-   "id": "afd556fc7c0a",
+   "id": "eb79e5a18b84",
    "origin": "scraper:boulderwelt_frankfurt"
   },
   {
    "title": "Kinderkletterclub 8–11 Jahre",
    "title_en": "",
    "category": "climbing",
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "time": "16:00",
    "venue": "Wiesbadener Nordwand",
    "city": "Wiesbaden",
@@ -1995,21 +940,6 @@
    "english": false,
    "id": "e32ea14b6e2f",
    "dates": [
-    {
-     "date": "2026-12-23",
-     "time": "16:00",
-     "url": "https://nordwand.store/produkt/kidsclub/"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "16:00",
-     "url": "https://nordwand.store/produkt/kidsclub/"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "16:00",
-     "url": "https://nordwand.store/produkt/kidsclub/"
-    },
     {
      "date": "2026-12-30",
      "time": "16:00",
@@ -2119,948 +1049,24 @@
      "date": "2027-02-17",
      "time": "16:00",
      "url": "https://nordwand.store/produkt/kidsclub/"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "16:00",
+     "url": "https://nordwand.store/produkt/kidsclub/"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "16:00",
+     "url": "https://nordwand.store/produkt/kidsclub/"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "16:00",
+     "url": "https://nordwand.store/produkt/kidsclub/"
     }
    ],
    "origin": "scraper:nordwand_wiesbaden"
-  },
-  {
-   "title": "SANTA CLAUS – Das neue Weihnachtsmusical",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-23",
-   "time": "16:30",
-   "venue": "Frankfurter Hof Mainz",
-   "city": "Mainz",
-   "address": "Augustinerstr. 55, 55116 Mainz",
-   "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://www.reservix.de/p/reservix/event/2550944",
-   "source": "https://www.frankfurter-hof-mainz.de/programm-tickets/details/santa-claus-das-neue-weihnachtsmusical/",
-   "english": false,
-   "id": "153a84898771",
-   "origin": "scraper:frankfurter_hof_mainz"
-  },
-  {
-   "title": "Christmas Moments with Friends – Jazz trifft Weihnachten",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-23",
-   "time": "18:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=160567&eventId=263256",
-   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
-   "english": false,
-   "id": "bef4cf68bcbf",
-   "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "Die Nacht vor Weihnachten",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-23",
-   "time": "18:00",
-   "venue": "Oper Frankfurt – Opernhaus",
-   "city": "Frankfurt",
-   "address": "Willy-Brandt-Platz 1, 60311 Frankfurt am Main",
-   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4856",
-   "source": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4856",
-   "english": false,
-   "id": "4d64340af7e3",
-   "dates": [
-    {
-     "date": "2026-12-23",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4856"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4857"
-    },
-    {
-     "date": "2027-01-01",
-     "time": "18:00",
-     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16029&languages=de"
-    }
-   ],
-   "origin": "scraper:oper_frankfurt"
-  },
-  {
-   "title": "Alles Liebe!",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "venue": "Hessisches Staatstheater – Großes Haus",
-   "city": "Wiesbaden",
-   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
-   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "10 – 68 €",
-   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18020",
-   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2026-12/alles-liebe/2106/",
-   "english": false,
-   "id": "5de34e0a2120",
-   "dates": [
-    {
-     "date": "2026-12-23",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18020"
-    },
-    {
-     "date": "2027-01-24",
-     "time": "18:00",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18027"
-    }
-   ],
-   "origin": "scraper:staatstheater_wiesbaden"
-  },
-  {
-   "title": "Mädness & Döll: Aja, Weihnachten | Special Guest: MC Rene",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "venue": "Centralstation Darmstadt",
-   "city": "Darmstadt",
-   "address": "Im Carree, 64283 Darmstadt",
-   "description": "Concert at Centralstation Darmstadt, Darmstadt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://centralstation-darmstadt.de/event/maedness-doell-aja-weihnachten/",
-   "source": "https://www.centralstation-darmstadt.de/programm",
-   "english": false,
-   "id": "b213d4123037",
-   "origin": "scraper:centralstation_darmstadt"
-  },
-  {
-   "title": "Peter and the Test Tube Babies",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "venue": "Batschkapp",
-   "city": "Frankfurt",
-   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
-   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://www.batschkapp.net/events/peter-and-the-test-tube-babies-frankfurt-batschkapp-2026-12-23-200000",
-   "source": "https://www.batschkapp.net/batschkapp",
-   "english": false,
-   "id": "e79ec4427740",
-   "origin": "scraper:batschkapp"
-  },
-  {
-   "title": "Weihnachtskonzert",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "venue": "Staatstheater Mainz – Großes Haus",
-   "city": "Mainz",
-   "address": "Gutenbergplatz 7, 55116 Mainz",
-   "description": "Concert at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21010",
-   "source": "https://www.staatstheater-mainz.com/veranstaltungen/konzerte-26-27/weihnachtskonzert",
-   "english": false,
-   "id": "c062447c79a7",
-   "dates": [
-    {
-     "date": "2026-12-23",
-     "time": "20:00",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21010"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "18:00",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21011"
-    }
-   ],
-   "origin": "scraper:staatstheater_mainz"
-  },
-  {
-   "title": "Tan Taşçı",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-23",
-   "time": "20:30",
-   "venue": "Jahrhunderthalle Frankfurt",
-   "city": "Frankfurt",
-   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
-   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10230404105760&tourId=10230404094347",
-   "source": "https://www.jahrhunderthalle.de/programm/tan-tasci/23-12-2026/20-30",
-   "english": false,
-   "id": "c14c44f2674e",
-   "origin": "scraper:jahrhunderthalle"
-  },
-  {
-   "title": "Heiligabendkonzert - Ausverkauft",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=160742&eventId=267523",
-   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
-   "english": false,
-   "id": "0498aafc6048",
-   "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "Weihnachtlicher Melodienreigen Weihnachtskonzert",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/Weihnachtlicher-Melodienreigen-Weihnachtskonzert-am-24-Dezember-2026-Kurhaus-Wiesbaden/4xFDb6h",
-   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
-   "english": false,
-   "id": "205d615dea30",
-   "origin": "scraper:termine_kurhaus"
-  },
-  {
-   "title": "RheinRunners Lauftreff",
-   "title_en": "",
-   "category": "running",
-   "date": "2026-12-24",
-   "time": "19:00",
-   "venue": "Sportraum Mainz",
-   "city": "Mainz",
-   "address": "Curiestraße 2, 55129 Mainz",
-   "description": "Run at Sportraum Mainz, Mainz. See the organiser's page for programme and tickets.",
-   "price": "Free",
-   "url": "https://laufzeit-mainz.de/lauftreff",
-   "source": "https://laufzeit-mainz.de/lauftreff",
-   "english": false,
-   "id": "7e72bdc6005b",
-   "dates": [
-    {
-     "date": "2026-12-24",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-01-14",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-01-21",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-01-28",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-02-04",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-02-11",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    },
-    {
-     "date": "2027-02-18",
-     "time": "19:00",
-     "url": "https://laufzeit-mainz.de/lauftreff"
-    }
-   ],
-   "origin": "scraper:rheinrunners"
-  },
-  {
-   "title": "Der Nussknacker klassisches Ballett mit Orchester",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-25",
-   "time": "15:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=156200&eventId=273979",
-   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
-   "english": false,
-   "id": "c0790d2745c3",
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "time": "15:00",
-     "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=156200&eventId=273979"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "19:00",
-     "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=156200&eventId=281426"
-    }
-   ],
-   "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "A Chorus Line",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-25",
-   "time": "18:00",
-   "venue": "Staatstheater Darmstadt – Großes Haus",
-   "city": "Darmstadt",
-   "address": "Georg-Büchner-Platz 1, 64283 Darmstadt",
-   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
-   "price": "15,00 € bis 120,00 €",
-   "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13745",
-   "source": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13745",
-   "english": false,
-   "id": "949a9f28587d",
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "time": "18:00",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13745"
-    },
-    {
-     "date": "2027-01-15",
-     "time": "19:30",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13782"
-    },
-    {
-     "date": "2027-01-23",
-     "time": "19:30",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13813"
-    },
-    {
-     "date": "2027-01-31",
-     "time": "18:00",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13847"
-    },
-    {
-     "date": "2027-02-06",
-     "time": "19:30",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13858"
-    },
-    {
-     "date": "2027-02-07",
-     "time": "18:00",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13862"
-    },
-    {
-     "date": "2027-02-13",
-     "time": "19:30",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13880"
-    }
-   ],
-   "origin": "scraper:staatstheater_darmstadt"
-  },
-  {
-   "title": "Maaraue parkrun",
-   "title_en": "",
-   "category": "running",
-   "date": "2026-12-26",
-   "time": "09:00",
-   "venue": "Maaraue parkrun",
-   "city": "Wiesbaden",
-   "address": "Maaraue 27, 55246 Wiesbaden",
-   "description": "Run at Maaraue parkrun, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "Free",
-   "url": "https://www.parkrun.com.de/maaraue/",
-   "source": "https://www.parkrun.com.de/maaraue/",
-   "english": true,
-   "id": "92f76fb0bf90",
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-01-02",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-01-16",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-01-23",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-01-30",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-02-06",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-02-13",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    },
-    {
-     "date": "2027-02-20",
-     "time": "09:00",
-     "url": "https://www.parkrun.com.de/maaraue/"
-    }
-   ],
-   "origin": "scraper:parkrun_maaraue"
-  },
-  {
-   "title": "Hänsel und Gretel",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "venue": "Oper Frankfurt – Opernhaus",
-   "city": "Frankfurt",
-   "address": "Willy-Brandt-Platz 1, 60311 Frankfurt am Main",
-   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://oper-frankfurt.de/de/spielplan/haensel-und-gretel_5/?id_datum=4841",
-   "source": "https://oper-frankfurt.de/de/spielplan/haensel-und-gretel_5/?id_datum=4841",
-   "english": false,
-   "id": "7bcd16270095",
-   "origin": "scraper:oper_frankfurt"
-  },
-  {
-   "title": "Nachtträume",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "venue": "Staatstheater Darmstadt – Großes Haus",
-   "city": "Darmstadt",
-   "address": "Georg-Büchner-Platz 1, 64283 Darmstadt",
-   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
-   "price": "15,00 € bis 85,00 €",
-   "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13749",
-   "source": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13749",
-   "english": false,
-   "id": "a93fc360c27d",
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "time": "18:00",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13749"
-    },
-    {
-     "date": "2027-01-16",
-     "time": "19:30",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13787"
-    },
-    {
-     "date": "2027-01-24",
-     "time": "18:00",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13819"
-    },
-    {
-     "date": "2027-01-29",
-     "time": "19:30",
-     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-14728"
-    }
-   ],
-   "origin": "scraper:staatstheater_darmstadt"
-  },
-  {
-   "title": "La Bohème",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "venue": "Hessisches Staatstheater – Großes Haus",
-   "city": "Wiesbaden",
-   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
-   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "16 – 116 €",
-   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18021",
-   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2026-12/boheme-26-27/2115/",
-   "english": false,
-   "id": "16001e769a78",
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18021"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18022"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/17617"
-    },
-    {
-     "date": "2027-02-19",
-     "time": "19:30",
-     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18054"
-    }
-   ],
-   "origin": "scraper:staatstheater_wiesbaden"
-  },
-  {
-   "title": "Farhad Darya",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "venue": "Jahrhunderthalle Frankfurt",
-   "city": "Frankfurt",
-   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
-   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10229953553246&tourId=10229953541833",
-   "source": "https://www.jahrhunderthalle.de/programm/farhad-darya/26-12-2026/20-00",
-   "english": false,
-   "id": "617371c0e441",
-   "origin": "scraper:jahrhunderthalle"
-  },
-  {
-   "title": "Rodgau Monotones",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "venue": "Batschkapp",
-   "city": "Frankfurt",
-   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
-   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://www.batschkapp.net/events/rodgau-monotones-frankfurt-batschkapp-2026-12-26-200000",
-   "source": "https://www.batschkapp.net/batschkapp",
-   "english": false,
-   "id": "f7975b54458e",
-   "origin": "scraper:batschkapp"
-  },
-  {
-   "title": "LC Olympia Lauftreff (2026)",
-   "title_en": "",
-   "category": "running",
-   "date": "2026-12-27",
-   "time": "10:00",
-   "venue": "LC Olympia Wiesbaden Lauftreff",
-   "city": "Wiesbaden",
-   "address": "Parkplatz Nerobergbahn, Wilhelminenstraße 51, 65193 Wiesbaden",
-   "description": "Run at LC Olympia Wiesbaden Lauftreff, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "Free",
-   "url": "https://lcolympia.de/index.php/waswannwo/lcokalender/lauftreff/lauftreff-2026-27-12-2026",
-   "source": "https://lcolympia.de/index.php/waswannwo/lcokalender/lauftreff",
-   "english": false,
-   "id": "79b7c178dd3f",
-   "dates": [
-    {
-     "date": "2026-12-27",
-     "time": "10:00",
-     "url": "https://lcolympia.de/index.php/waswannwo/lcokalender/lauftreff/lauftreff-2026-27-12-2026"
-    },
-    {
-     "date": "2027-01-03",
-     "time": "10:00",
-     "url": "https://lcolympia.de/index.php/waswannwo/lcokalender/lauftreff/lauftreff-2026-03-01-2027"
-    }
-   ],
-   "origin": "scraper:lc_olympia"
-  },
-  {
-   "title": "Schneekönigin - das Musical",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-27",
-   "time": "15:00",
-   "venue": "Kurhaus Wiesbaden",
-   "city": "Wiesbaden",
-   "address": "Kurhausplatz 1, 65189 Wiesbaden",
-   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=167749&eventId=280836",
-   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
-   "english": false,
-   "id": "8091ff24ff38",
-   "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "Picobello, ahoi!",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-27",
-   "time": "15:30",
-   "venue": "Staatstheater Mainz",
-   "city": "Mainz",
-   "address": "Gutenbergplatz 7, 55116 Mainz",
-   "description": "Classical music at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21136",
-   "source": "https://www.staatstheater-mainz.com/veranstaltungen/oper-26-27/picobello-ahoi",
-   "english": false,
-   "id": "d66e69827f58",
-   "dates": [
-    {
-     "date": "2026-12-27",
-     "time": "15:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21136"
-    },
-    {
-     "date": "2027-01-28",
-     "time": "10:00",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21548"
-    },
-    {
-     "date": "2027-01-31",
-     "time": "15:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21549"
-    },
-    {
-     "date": "2027-02-20",
-     "time": "15:30",
-     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21634"
-    }
-   ],
-   "origin": "scraper:staatstheater_mainz"
-  },
-  {
-   "title": "Lohengrin",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-27",
-   "time": "18:00",
-   "venue": "Staatstheater Mainz – Großes Haus",
-   "city": "Mainz",
-   "address": "Gutenbergplatz 7, 55116 Mainz",
-   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21000",
-   "source": "https://www.staatstheater-mainz.com/veranstaltungen/oper-26-27/lohengrin",
-   "english": false,
-   "id": "8b06677ee01a",
-   "origin": "scraper:staatstheater_mainz"
-  },
-  {
-   "title": "Tosca",
-   "title_en": "",
-   "category": "classical",
-   "date": "2026-12-27",
-   "time": "18:00",
-   "venue": "Hessisches Staatstheater – Großes Haus",
-   "city": "Wiesbaden",
-   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
-   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "16 – 116 €",
-   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/17996",
-   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2026-12/tosca/2205/",
-   "english": false,
-   "id": "bf9b6ac1b3f0",
-   "origin": "scraper:staatstheater_wiesbaden"
-  },
-  {
-   "title": "English Improv/Stand-Up Comedy Show: POWERPOINT KARAOKE!",
-   "title_en": "",
-   "category": "general",
-   "date": "2026-12-27",
-   "time": "19:30",
-   "venue": "Paul & Tim",
-   "city": "Frankfurt",
-   "address": "Europa-Allee 147, Frankfurt",
-   "description": "Event at Paul & Tim, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://www.eventbrite.de/e/english-improvstand-up-comedy-show-powerpoint-karaoke-tickets-2003788435150",
-   "source": "https://www.eventbrite.com/d/germany--frankfurt-am-main/english-comedy/",
-   "english": false,
-   "id": "857c66e149ce",
-   "origin": "scraper:eventbrite"
-  },
-  {
-   "title": "Ehrlich Brothers",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-27",
-   "time": "",
-   "venue": "Festhalle Frankfurt",
-   "city": "Frankfurt",
-   "address": "Ludwig-Erhard-Anlage 1, 60327 Frankfurt am Main",
-   "description": "Concert at Festhalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "http://festhalle.messefrankfurt.com/ehrlichbrothers",
-   "source": "https://festhalle.messefrankfurt.com/frankfurt/de/veranstaltungen.html",
-   "english": false,
-   "id": "0c589840ef82",
-   "origin": "scraper:festhalle"
-  },
-  {
-   "title": "Feriencamp 8–12 Jahre",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-28",
-   "time": "09:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/10849",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "fdfa605fdf36",
-   "dates": [
-    {
-     "date": "2026-12-28",
-     "time": "09:00",
-     "url": "https://plus.boulderwelt.de/event/10849"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "09:00",
-     "url": "https://plus.boulderwelt.de/event/10849"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "09:00",
-     "url": "https://plus.boulderwelt.de/event/10849"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "09:00",
-     "url": "https://plus.boulderwelt.de/event/10849"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Kinderferienspaß 5–8 Jahre",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-28",
-   "time": "10:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/6930",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "b6eff9cbe640",
-   "dates": [
-    {
-     "date": "2026-12-28",
-     "time": "10:00",
-     "url": "https://plus.boulderwelt.de/event/6930"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "10:00",
-     "url": "https://plus.boulderwelt.de/event/6930"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "10:00",
-     "url": "https://plus.boulderwelt.de/event/6930"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Kinderferienspaß 7–10 Jahre",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-28",
-   "time": "10:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/6931",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "52ce65393ac5",
-   "dates": [
-    {
-     "date": "2026-12-28",
-     "time": "10:00",
-     "url": "https://plus.boulderwelt.de/event/6931"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "10:00",
-     "url": "https://plus.boulderwelt.de/event/6931"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "10:00",
-     "url": "https://plus.boulderwelt.de/event/6931"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
-   "title": "Völkerball - A Tribute To Rammstein",
-   "title_en": "",
-   "category": "music",
-   "date": "2026-12-28",
-   "time": "20:00",
-   "venue": "Batschkapp",
-   "city": "Frankfurt",
-   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
-   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://www.batschkapp.net/events/voelkerball-a-tribute-to-rammstein-frankfurt-batschkapp-2026-12-28-200000",
-   "source": "https://www.batschkapp.net/batschkapp",
-   "english": false,
-   "id": "b0d96b0a1a51",
-   "origin": "scraper:batschkapp"
-  },
-  {
-   "title": "Kinderkletterclub 11–16 Jahre",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "venue": "Wiesbadener Nordwand",
-   "city": "Wiesbaden",
-   "address": "Hagenauer Straße 49, 65203 Wiesbaden",
-   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "€19.95",
-   "url": "https://nordwand.store/produkt/jugendclub/",
-   "source": "https://wiesbadener-nordwand.de/",
-   "english": false,
-   "id": "29a490ddcecc",
-   "dates": [
-    {
-     "date": "2026-12-29",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-05",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-12",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-14",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-21",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-01-28",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-02-02",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-02-04",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-02-11",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-02-16",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    },
-    {
-     "date": "2027-02-18",
-     "time": "17:30",
-     "url": "https://nordwand.store/produkt/jugendclub/"
-    }
-   ],
-   "origin": "scraper:nordwand_wiesbaden"
-  },
-  {
-   "title": "Boulderspaßtag ab 5 Jahren",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-30",
-   "time": "09:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/6888",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "eb79e5a18b84",
-   "origin": "scraper:boulderwelt_frankfurt"
   },
   {
    "title": "Così fan tutte",
@@ -3156,23 +1162,6 @@
    "origin": "scraper:nordwand_wiesbaden"
   },
   {
-   "title": "Einführung für Boulderneulinge",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/10912",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "1877a4a29e4c",
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
    "title": "Unheilig & Special Guests",
    "title_en": "",
    "category": "music",
@@ -3239,6 +1228,40 @@
     }
    ],
    "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "La Bohème",
+   "title_en": "",
+   "category": "classical",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "venue": "Hessisches Staatstheater – Großes Haus",
+   "city": "Wiesbaden",
+   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
+   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "16 – 116 €",
+   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18022",
+   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2026-12/boheme-26-27/2116/",
+   "english": false,
+   "id": "16001e769a78",
+   "dates": [
+    {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18022"
+    },
+    {
+     "date": "2027-01-09",
+     "time": "19:30",
+     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/17617"
+    },
+    {
+     "date": "2027-02-19",
+     "time": "19:30",
+     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18054"
+    }
+   ],
+   "origin": "scraper:staatstheater_wiesbaden"
   },
   {
    "title": "Die Fledermaus",
@@ -3358,6 +1381,119 @@
    "origin": "scraper:staatstheater_mainz"
   },
   {
+   "title": "Un ballo in maschera",
+   "title_en": "",
+   "category": "classical",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "venue": "Oper Frankfurt – Opernhaus",
+   "city": "Frankfurt",
+   "address": "Willy-Brandt-Platz 1, 60311 Frankfurt am Main",
+   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/?id_datum=4848",
+   "source": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/?id_datum=4848",
+   "english": false,
+   "id": "dce1b05af4ab",
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "time": "18:00",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/?id_datum=4848"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "19:30",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16136&languages=de"
+    },
+    {
+     "date": "2027-01-09",
+     "time": "19:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16137&languages=de"
+    },
+    {
+     "date": "2027-01-15",
+     "time": "19:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16138&languages=de"
+    },
+    {
+     "date": "2027-01-24",
+     "time": "18:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16139&languages=de"
+    },
+    {
+     "date": "2027-01-30",
+     "time": "19:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16140&languages=de"
+    }
+   ],
+   "origin": "scraper:oper_frankfurt"
+  },
+  {
+   "title": "RheinRunners Lauftreff",
+   "title_en": "",
+   "category": "running",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "venue": "Sportraum Mainz",
+   "city": "Mainz",
+   "address": "Curiestraße 2, 55129 Mainz",
+   "description": "Run at Sportraum Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "Free",
+   "url": "https://laufzeit-mainz.de/lauftreff",
+   "source": "https://laufzeit-mainz.de/lauftreff",
+   "english": false,
+   "id": "7e72bdc6005b",
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-01-14",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-01-21",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-02-04",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-02-11",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-02-18",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "19:00",
+     "url": "https://laufzeit-mainz.de/lauftreff"
+    }
+   ],
+   "origin": "scraper:rheinrunners"
+  },
+  {
    "title": "Hoffmanns Erzählungen",
    "title_en": "",
    "category": "classical",
@@ -3431,23 +1567,6 @@
    "origin": "scraper:oper_frankfurt"
   },
   {
-   "title": "Einführung für Boulderneulinge",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/16820",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "757fdcc57e7d",
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
    "title": "Neujahrskonzert",
    "title_en": "",
    "category": "music",
@@ -3463,6 +1582,23 @@
    "english": false,
    "id": "47b883640f31",
    "origin": "scraper:staatstheater_wiesbaden"
+  },
+  {
+   "title": "Die Nacht vor Weihnachten",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "venue": "Oper Frankfurt – Opernhaus",
+   "city": "Frankfurt",
+   "address": "Willy-Brandt-Platz 1, 60311 Frankfurt am Main",
+   "description": "Classical music at Oper Frankfurt – Opernhaus, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16029&languages=de",
+   "source": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4858",
+   "english": false,
+   "id": "4d64340af7e3",
+   "origin": "scraper:oper_frankfurt"
   },
   {
    "title": "Neujahrskonzert",
@@ -3526,6 +1662,70 @@
    "english": false,
    "id": "2eaa2dbd2833",
    "origin": "scraper:studiobloc_wiesbaden"
+  },
+  {
+   "title": "Maaraue parkrun",
+   "title_en": "",
+   "category": "running",
+   "date": "2027-01-02",
+   "time": "09:00",
+   "venue": "Maaraue parkrun",
+   "city": "Wiesbaden",
+   "address": "Maaraue 27, 55246 Wiesbaden",
+   "description": "Run at Maaraue parkrun, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "Free",
+   "url": "https://www.parkrun.com.de/maaraue/",
+   "source": "https://www.parkrun.com.de/maaraue/",
+   "english": true,
+   "id": "92f76fb0bf90",
+   "dates": [
+    {
+     "date": "2027-01-02",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-01-09",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-01-16",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-01-23",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-01-30",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-02-06",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-02-13",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-02-20",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "09:00",
+     "url": "https://www.parkrun.com.de/maaraue/"
+    }
+   ],
+   "origin": "scraper:parkrun_maaraue"
   },
   {
    "title": "Boulderspaßtag ab 5 Jahren",
@@ -3629,6 +1829,16 @@
      "date": "2027-02-20",
      "time": "12:00",
      "url": "https://nordwand.store/produkt/grundkurs-top-rope-2/"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "19:00",
+     "url": "https://nordwand.store/produkt/grundkurs-top-rope-2/"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "12:00",
+     "url": "https://nordwand.store/produkt/grundkurs-top-rope-2/"
     }
    ],
    "origin": "scraper:nordwand_wiesbaden"
@@ -3649,40 +1859,6 @@
    "english": false,
    "id": "cf73e57efaa2",
    "origin": "scraper:kurhaus_wiesbaden"
-  },
-  {
-   "title": "Grundkurs",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2027-01-02",
-   "time": "18:30",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/16830",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "bd94d084742a",
-   "dates": [
-    {
-     "date": "2027-01-02",
-     "time": "18:30",
-     "url": "https://plus.boulderwelt.de/event/16830"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "18:30",
-     "url": "https://plus.boulderwelt.de/event/16830"
-    },
-    {
-     "date": "2027-01-16",
-     "time": "18:30",
-     "url": "https://plus.boulderwelt.de/event/16830"
-    }
-   ],
-   "origin": "scraper:boulderwelt_frankfurt"
   },
   {
    "title": "Schwanensee - Royal Classical Ballet im Kurhaus",
@@ -3719,21 +1895,21 @@
    "origin": "scraper:boulderwelt_frankfurt"
   },
   {
-   "title": "Einführung für Boulderneulinge",
+   "title": "LC Olympia Lauftreff (2026)",
    "title_en": "",
-   "category": "climbing",
+   "category": "running",
    "date": "2027-01-03",
    "time": "10:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/16821",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "venue": "LC Olympia Wiesbaden Lauftreff",
+   "city": "Wiesbaden",
+   "address": "Parkplatz Nerobergbahn, Wilhelminenstraße 51, 65193 Wiesbaden",
+   "description": "Run at LC Olympia Wiesbaden Lauftreff, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "Free",
+   "url": "https://lcolympia.de/index.php/waswannwo/lcokalender/lauftreff/lauftreff-2026-03-01-2027",
+   "source": "https://lcolympia.de/index.php/waswannwo/lcokalender/lauftreff",
    "english": false,
-   "id": "781358308e21",
-   "origin": "scraper:boulderwelt_frankfurt"
+   "id": "79b7c178dd3f",
+   "origin": "scraper:lc_olympia"
   },
   {
    "title": "Neujahrskonzert - Johann-Strauss-Orchester Wiesbaden",
@@ -3845,23 +2021,6 @@
    "origin": "scraper:festhalle"
   },
   {
-   "title": "Boulderspaßtag ab 5 Jahren",
-   "title_en": "",
-   "category": "climbing",
-   "date": "2027-01-04",
-   "time": "09:00",
-   "venue": "Boulderwelt Frankfurt",
-   "city": "Frankfurt",
-   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
-   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://plus.boulderwelt.de/event/14900",
-   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
-   "english": false,
-   "id": "3a7afcc7207a",
-   "origin": "scraper:boulderwelt_frankfurt"
-  },
-  {
    "title": "Feriencamp 8–12 Jahre",
    "title_en": "",
    "category": "climbing",
@@ -3964,6 +2123,11 @@
      "date": "2027-02-01",
      "time": "18:00",
      "url": "https://www.kletterkiste-mainz.de/artikel/Grip--Grow/142350"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "18:00",
+     "url": "https://www.kletterkiste-mainz.de/artikel/Grip--Grow/142350"
     }
    ],
    "origin": "scraper:kletterkiste_mainz"
@@ -4034,6 +2198,105 @@
    "source": "https://wiesbadener-nordwand.de/",
    "english": false,
    "id": "72af35c8be62",
+   "origin": "scraper:nordwand_wiesbaden"
+  },
+  {
+   "title": "Kinderkletterclub 11–16 Jahre",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-05",
+   "time": "17:30",
+   "venue": "Wiesbadener Nordwand",
+   "city": "Wiesbaden",
+   "address": "Hagenauer Straße 49, 65203 Wiesbaden",
+   "description": "Climbing at Wiesbadener Nordwand, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "€19.95",
+   "url": "https://nordwand.store/produkt/jugendclub/",
+   "source": "https://wiesbadener-nordwand.de/",
+   "english": false,
+   "id": "29a490ddcecc",
+   "dates": [
+    {
+     "date": "2027-01-05",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-12",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-14",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-19",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-21",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-04",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-11",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-18",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "17:30",
+     "url": "https://nordwand.store/produkt/jugendclub/"
+    }
+   ],
    "origin": "scraper:nordwand_wiesbaden"
   },
   {
@@ -4535,8 +2798,8 @@
    "city": "Wiesbaden",
    "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
    "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
-   "price": "",
-   "url": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2027-01/carmina-burana-26-27/2484/",
+   "price": "12 – 88 €",
+   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18521",
    "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2027-01/carmina-burana-26-27/2484/",
    "english": false,
    "id": "33a04b24c0bb",
@@ -4852,6 +3115,65 @@
    "english": false,
    "id": "5bf1475bed45",
    "origin": "scraper:staatstheater_wiesbaden"
+  },
+  {
+   "title": "Sky Night (UA)",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-01-10",
+   "time": "18:00",
+   "venue": "Staatstheater Mainz – U17",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – U17, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21398",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanz-26-27/sky-night-ua",
+   "english": false,
+   "id": "04b631afd69e",
+   "dates": [
+    {
+     "date": "2027-01-10",
+     "time": "18:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21398"
+    },
+    {
+     "date": "2027-01-11",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21391"
+    },
+    {
+     "date": "2027-01-19",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21392"
+    },
+    {
+     "date": "2027-01-20",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21393"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21394"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "11:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21397"
+    },
+    {
+     "date": "2027-02-03",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21395"
+    },
+    {
+     "date": "2027-02-18",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21396"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
   },
   {
    "title": "Technik Boost Workshop Slab",
@@ -5170,6 +3492,11 @@
      "date": "2027-02-17",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15688"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15688"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5217,6 +3544,11 @@
     },
     {
      "date": "2027-02-17",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15689"
+    },
+    {
+     "date": "2027-02-24",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15689"
     }
@@ -5268,6 +3600,11 @@
      "date": "2027-02-17",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15691"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15691"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5315,6 +3652,11 @@
     },
     {
      "date": "2027-02-17",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15690"
+    },
+    {
+     "date": "2027-02-24",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15690"
     }
@@ -5396,6 +3738,16 @@
      "date": "2027-02-19",
      "time": "16:00",
      "url": "https://plus.boulderwelt.de/event/15938"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15938"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "16:00",
+     "url": "https://plus.boulderwelt.de/event/15938"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5428,6 +3780,11 @@
     },
     {
      "date": "2027-02-10",
+     "time": "19:00",
+     "url": "https://nordwand.store/produkt/bouldern-einstiegskurs/"
+    },
+    {
+     "date": "2027-02-24",
      "time": "19:00",
      "url": "https://nordwand.store/produkt/bouldern-einstiegskurs/"
     }
@@ -5477,6 +3834,11 @@
     },
     {
      "date": "2027-02-17",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15692"
+    },
+    {
+     "date": "2027-02-24",
      "time": "19:00",
      "url": "https://plus.boulderwelt.de/event/15692"
     }
@@ -5596,6 +3958,11 @@
      "date": "2027-02-18",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15696"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15696"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5643,6 +4010,11 @@
     },
     {
      "date": "2027-02-18",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15693"
+    },
+    {
+     "date": "2027-02-25",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15693"
     }
@@ -5694,6 +4066,11 @@
      "date": "2027-02-18",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15694"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15694"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5741,6 +4118,11 @@
     },
     {
      "date": "2027-02-18",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15698"
+    },
+    {
+     "date": "2027-02-25",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15698"
     }
@@ -5792,6 +4174,11 @@
      "date": "2027-02-18",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15697"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15697"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5839,6 +4226,11 @@
     },
     {
      "date": "2027-02-18",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15699"
+    },
+    {
+     "date": "2027-02-25",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15699"
     }
@@ -5907,6 +4299,11 @@
      "date": "2027-02-18",
      "time": "19:00",
      "url": "https://plus.boulderwelt.de/event/15705"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15705"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5956,6 +4353,11 @@
      "date": "2027-02-18",
      "time": "19:00",
      "url": "https://plus.boulderwelt.de/event/15700"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15700"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -5988,6 +4390,11 @@
     },
     {
      "date": "2027-02-11",
+     "time": "19:00",
+     "url": "https://www.kletterkiste-mainz.de/klettertreff"
+    },
+    {
+     "date": "2027-02-25",
      "time": "19:00",
      "url": "https://www.kletterkiste-mainz.de/klettertreff"
     }
@@ -6037,6 +4444,11 @@
     },
     {
      "date": "2027-02-18",
+     "time": "19:00",
+     "url": "https://nordwand.store/produkt/vorstiegskurs/"
+    },
+    {
+     "date": "2027-02-25",
      "time": "19:00",
      "url": "https://nordwand.store/produkt/vorstiegskurs/"
     }
@@ -6173,6 +4585,11 @@
      "date": "2027-02-19",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15676"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15676"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -6220,6 +4637,11 @@
     },
     {
      "date": "2027-02-19",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15702"
+    },
+    {
+     "date": "2027-02-26",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15702"
     }
@@ -6271,6 +4693,11 @@
      "date": "2027-02-19",
      "time": "15:00",
      "url": "https://plus.boulderwelt.de/event/15701"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15701"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -6318,6 +4745,11 @@
     },
     {
      "date": "2027-02-19",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15695"
+    },
+    {
+     "date": "2027-02-26",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15695"
     }
@@ -6369,6 +4801,11 @@
      "date": "2027-02-19",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15703"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15703"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -6416,6 +4853,11 @@
     },
     {
      "date": "2027-02-19",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15707"
+    },
+    {
+     "date": "2027-02-26",
      "time": "17:00",
      "url": "https://plus.boulderwelt.de/event/15707"
     }
@@ -6467,6 +4909,11 @@
      "date": "2027-02-19",
      "time": "19:00",
      "url": "https://plus.boulderwelt.de/event/15706"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15706"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -6514,6 +4961,11 @@
     },
     {
      "date": "2027-02-19",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15704"
+    },
+    {
+     "date": "2027-02-26",
      "time": "19:00",
      "url": "https://plus.boulderwelt.de/event/15704"
     }
@@ -6570,6 +5022,144 @@
    "english": false,
    "id": "ba3c4fd9aad2",
    "origin": "scraper:luma"
+  },
+  {
+   "title": "Youngsters| 11–14 Jahre | YT-191",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15937",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "a6c4892e953f",
+   "dates": [
+    {
+     "date": "2027-01-15",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-01-18",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-01-29",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-05",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-12",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-19",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15937"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "A Chorus Line",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "venue": "Staatstheater Darmstadt – Großes Haus",
+   "city": "Darmstadt",
+   "address": "Georg-Büchner-Platz 1, 64283 Darmstadt",
+   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
+   "price": "15,00 € bis 110,00 €",
+   "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13782",
+   "source": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13782",
+   "english": false,
+   "id": "949a9f28587d",
+   "dates": [
+    {
+     "date": "2027-01-15",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13782"
+    },
+    {
+     "date": "2027-01-23",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13813"
+    },
+    {
+     "date": "2027-01-31",
+     "time": "18:00",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13847"
+    },
+    {
+     "date": "2027-02-06",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13858"
+    },
+    {
+     "date": "2027-02-07",
+     "time": "18:00",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13862"
+    },
+    {
+     "date": "2027-02-13",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/a-chorus-line.2259/#event-13880"
+    }
+   ],
+   "origin": "scraper:staatstheater_darmstadt"
   },
   {
    "title": "Happy New Ears",
@@ -6630,6 +5220,16 @@
      "date": "2027-01-16",
      "time": "11:30",
      "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21223"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "10:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21224"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "11:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21225"
     }
    ],
    "origin": "scraper:staatstheater_mainz"
@@ -6828,6 +5428,40 @@
    "origin": "scraper:termine_kurhaus"
   },
   {
+   "title": "Nachtträume",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-01-16",
+   "time": "19:30",
+   "venue": "Staatstheater Darmstadt – Großes Haus",
+   "city": "Darmstadt",
+   "address": "Georg-Büchner-Platz 1, 64283 Darmstadt",
+   "description": "Classical music at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
+   "price": "15,00 € bis 60,00 €",
+   "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13787",
+   "source": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13787",
+   "english": false,
+   "id": "a93fc360c27d",
+   "dates": [
+    {
+     "date": "2027-01-16",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13787"
+    },
+    {
+     "date": "2027-01-24",
+     "time": "18:00",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-13819"
+    },
+    {
+     "date": "2027-01-29",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/nachttraeume.2276/#event-14728"
+    }
+   ],
+   "origin": "scraper:staatstheater_darmstadt"
+  },
+  {
    "title": "Summertime",
    "title_en": "",
    "category": "classical",
@@ -7024,7 +5658,7 @@
    "city": "Frankfurt",
    "address": "Opernplatz 1, 60313 Frankfurt am Main",
    "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "from €77",
+   "price": "",
    "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76559",
    "source": "https://www.alteoper.de/de/programm/1822-neujahrskonzert/18882",
    "english": false,
@@ -7095,6 +5729,330 @@
    "origin": "scraper:boulderwelt_frankfurt"
   },
   {
+   "title": "Boulderkids, fünf bis sechs Jahre, BK-151",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-18",
+   "time": "15:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15677",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "67d74ce71b3f",
+   "dates": [
+    {
+     "date": "2027-01-18",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15677"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderkids, sieben bis zehn Jahre, BK-152",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-18",
+   "time": "15:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15678",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "523b55763086",
+   "dates": [
+    {
+     "date": "2027-01-18",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15678"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderkids, elf bis vierzehn Jahre, BK-172",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-18",
+   "time": "17:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15680",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "fb8cc3f83979",
+   "dates": [
+    {
+     "date": "2027-01-18",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15680"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderkids, sieben bis zehn Jahre, BK-171",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-18",
+   "time": "17:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15679",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "e1070eee5913",
+   "dates": [
+    {
+     "date": "2027-01-18",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15679"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderkids, elf bis vierzehn Jahre, BK-191",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-18",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15681",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "b5aa7db61907",
+   "dates": [
+    {
+     "date": "2027-01-18",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15681"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderteens, vierzehn bis siebzehn Jahre, BT-191",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-18",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15682",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "ac01a44346e9",
+   "dates": [
+    {
+     "date": "2027-01-18",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    },
+    {
+     "date": "2027-01-25",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    },
+    {
+     "date": "2027-02-01",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    },
+    {
+     "date": "2027-02-08",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    },
+    {
+     "date": "2027-02-22",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    },
+    {
+     "date": "2027-03-01",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15682"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
    "title": "In der Strafkolonie",
    "title_en": "",
    "category": "classical",
@@ -7141,6 +6099,104 @@
    "origin": "scraper:alte_oper"
   },
   {
+   "title": "Boulderkids, fünf bis sechs Jahre, BK-251",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-19",
+   "time": "15:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15683",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "6d8ff7767910",
+   "dates": [
+    {
+     "date": "2027-01-19",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15683"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15683"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15683"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15683"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15683"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15683"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderkids, sieben bis zehn Jahre, BK-252",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-19",
+   "time": "15:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15684",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "8c3b15045631",
+   "dates": [
+    {
+     "date": "2027-01-19",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15684"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15684"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15684"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15684"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15684"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "15:00",
+     "url": "https://plus.boulderwelt.de/event/15684"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
    "title": "Die Königin der Frösche",
    "title_en": "",
    "category": "classical",
@@ -7156,6 +6212,153 @@
    "english": false,
    "id": "9ce982b1ae95",
    "origin": "scraper:staatstheater_wiesbaden"
+  },
+  {
+   "title": "Boulderkids, elf bis vierzehn Jahre, BK-272",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-19",
+   "time": "17:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15686",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "2a0aa87cda3a",
+   "dates": [
+    {
+     "date": "2027-01-19",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15686"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15686"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15686"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15686"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15686"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15686"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderkids, sieben bis zehn Jahre, BK-271",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-19",
+   "time": "17:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15685",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "032620fdb052",
+   "dates": [
+    {
+     "date": "2027-01-19",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15685"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15685"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15685"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15685"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15685"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "17:00",
+     "url": "https://plus.boulderwelt.de/event/15685"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Boulderteens, vierzehn bis siebzehn Jahre, BT-291",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-19",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/15687",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "4eb69dc2a804",
+   "dates": [
+    {
+     "date": "2027-01-19",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15687"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15687"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15687"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15687"
+    },
+    {
+     "date": "2027-02-16",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15687"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/15687"
+    }
+   ],
+   "origin": "scraper:boulderwelt_frankfurt"
   },
   {
    "title": "Technik Boost Workshop Koordination 2",
@@ -7219,7 +6422,7 @@
    "address": "Kurhausplatz 1, 65189 Wiesbaden",
    "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=162529&eventId=272308",
+   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=169414&eventId=283387",
    "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
    "english": false,
    "id": "4d77d00dbc8f",
@@ -7277,6 +6480,35 @@
    "origin": "scraper:alte_oper"
   },
   {
+   "title": "Einstiegs-Kletterkurs für Jugendliche und junge Erwachsene",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-21",
+   "time": "18:00",
+   "venue": "Kletterkiste Mainz",
+   "city": "Mainz",
+   "address": "Turmstr. 85, 55120 Mainz",
+   "description": "Climbing at Kletterkiste Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "€65–€100",
+   "url": "https://www.kletterkiste-mainz.de/kletterkurse",
+   "source": "https://www.kletterkiste-mainz.de/kletterkurse",
+   "english": false,
+   "id": "2c9cfd03ebad",
+   "dates": [
+    {
+     "date": "2027-01-21",
+     "time": "18:00",
+     "url": "https://www.kletterkiste-mainz.de/kletterkurse"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "18:00",
+     "url": "https://www.kletterkiste-mainz.de/kletterkurse"
+    }
+   ],
+   "origin": "scraper:kletterkiste_mainz"
+  },
+  {
    "title": "hr-Sinfonieorchester",
    "title_en": "",
    "category": "classical",
@@ -7311,6 +6543,11 @@
      "date": "2027-02-12",
      "time": "20:00",
      "url": "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/quasi-una-fantasia,grosse-reihe-quasi-una-fantasia-100.html"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "20:00",
+     "url": "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/fausts-verdammnis,grosse-reihe-fausts-verdammnis-100.html"
     }
    ],
    "origin": "scraper:alte_oper"
@@ -7467,6 +6704,23 @@
    "english": false,
    "id": "4bb531289ec3",
    "origin": "scraper:studiobloc_wiesbaden"
+  },
+  {
+   "title": "Technik Boost Workshop Slab",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-01-23",
+   "time": "17:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/16936",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "d30850ecf9d4",
+   "origin": "scraper:boulderwelt_frankfurt"
   },
   {
    "title": "Grundkurs für Frauen",
@@ -7858,6 +7112,23 @@
    "origin": "scraper:alte_oper"
   },
   {
+   "title": "Alles Liebe!",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-01-24",
+   "time": "18:00",
+   "venue": "Hessisches Staatstheater – Großes Haus",
+   "city": "Wiesbaden",
+   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
+   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "10 – 68 €",
+   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18027",
+   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2027-01/alles-liebe/2107/",
+   "english": false,
+   "id": "5de34e0a2120",
+   "origin": "scraper:staatstheater_wiesbaden"
+  },
+  {
    "title": "Beethoven, Missa Solemnis",
    "title_en": "",
    "category": "classical",
@@ -7972,6 +7243,11 @@
      "date": "2027-02-15",
      "time": "11:00",
      "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21614"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "10:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21615"
     }
    ],
    "origin": "scraper:staatstheater_mainz"
@@ -8072,6 +7348,40 @@
    "english": false,
    "id": "fe5d86375951",
    "origin": "scraper:ihk_frankfurt"
+  },
+  {
+   "title": "Picobello, ahoi!",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-01-28",
+   "time": "10:00",
+   "venue": "Staatstheater Mainz",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21548",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/oper-26-27/picobello-ahoi",
+   "english": false,
+   "id": "d66e69827f58",
+   "dates": [
+    {
+     "date": "2027-01-28",
+     "time": "10:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21548"
+    },
+    {
+     "date": "2027-01-31",
+     "time": "15:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21549"
+    },
+    {
+     "date": "2027-02-20",
+     "time": "15:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21634"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
   },
   {
    "title": "Mentale Stärke beim Bouldern",
@@ -8355,6 +7665,18 @@
    "source": "https://www.alteoper.de/de/programm/mein-lieblingsstuck/18972",
    "english": false,
    "id": "10861237da70",
+   "dates": [
+    {
+     "date": "2027-01-30",
+     "time": "11:00",
+     "url": "https://www.alteoper.de/de/programm/mein-lieblingsstuck/18972"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "11:00",
+     "url": "https://www.alteoper.de/de/programm/mein-lieblingsstuck/18973"
+    }
+   ],
    "origin": "scraper:alte_oper"
   },
   {
@@ -8494,6 +7816,23 @@
    "origin": "scraper:alte_oper"
   },
   {
+   "title": "Prunksitzung - Erbenheimer Brummer - 77 Jahre Brummer!",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-01-31",
+   "time": "16:33",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/Prunksitzung-Erbenheimer-Brummer-77-Jahre-Brummer-am-31-Januar-2027-Kurhaus-Wiesbaden/yNDtFSq",
+   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
+   "english": false,
+   "id": "33618a2cd550",
+   "origin": "scraper:termine_kurhaus"
+  },
+  {
    "title": "José Carreras & Plácido Domingo",
    "title_en": "",
    "category": "music",
@@ -8503,7 +7842,7 @@
    "city": "Frankfurt",
    "address": "Opernplatz 1, 60313 Frankfurt am Main",
    "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "from €255",
+   "price": "from €195",
    "url": "https://shop.alteoper.de/webshop/webticket/shop?event=79242",
    "source": "https://www.alteoper.de/de/programm/jose-carreras-placido-domingo/19229",
    "english": false,
@@ -8838,7 +8177,7 @@
    "city": "Frankfurt",
    "address": "Opernplatz 1, 60313 Frankfurt am Main",
    "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "from €84.99",
+   "price": "from €69.99",
    "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76390",
    "source": "https://www.alteoper.de/de/programm/the-sound-of-hans-zimmer-john-williams/18895",
    "english": false,
@@ -8958,6 +8297,23 @@
    "english": false,
    "id": "4997753f6e91",
    "origin": "scraper:studiobloc_wiesbaden"
+  },
+  {
+   "title": "Probehauskonzert 2027 Feat. Riot Please!!! / M.a.m.a. / Kupfer & Zink",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "Schlachthof Wiesbaden – Kesselhaus",
+   "city": "Wiesbaden",
+   "address": "Murnaustr. 1, 65189 Wiesbaden",
+   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "€10,00",
+   "url": "https://schlachthof-wiesbaden.de/events/probehauskonzert-2027",
+   "source": "https://schlachthof-wiesbaden.de/konzert",
+   "english": false,
+   "id": "854d8e6310c0",
+   "origin": "scraper:schlachthof_wiesbaden"
   },
   {
    "title": "Wu Tsang",
@@ -9372,7 +8728,7 @@
    "city": "Frankfurt",
    "address": "Opernplatz 1, 60313 Frankfurt am Main",
    "description": "Concert at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
-   "price": "from €56.90",
+   "price": "",
    "url": "https://shop.alteoper.de/webshop/webticket/shop?event=78588",
    "source": "https://www.alteoper.de/de/programm/loriot-szenen-einer-ehe/19212",
    "english": false,
@@ -9472,6 +8828,11 @@
      "date": "2027-02-19",
      "time": "19:00",
      "url": "https://plus.boulderwelt.de/event/16918"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/16918"
     }
    ],
    "origin": "scraper:boulderwelt_frankfurt"
@@ -9523,6 +8884,11 @@
      "date": "2027-02-20",
      "time": "19:30",
      "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/17619"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "18:00",
+     "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/18009"
     }
    ],
    "origin": "scraper:staatstheater_wiesbaden"
@@ -9928,6 +9294,16 @@
      "date": "2027-02-21",
      "time": "18:00",
      "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16150&languages=de"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "19:30",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16151&languages=de"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "18:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16152&languages=de"
     }
    ],
    "origin": "scraper:oper_frankfurt"
@@ -10219,6 +9595,18 @@
    "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
    "english": false,
    "id": "0507c854e2c8",
+   "dates": [
+    {
+     "date": "2027-02-18",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/16915"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "19:00",
+     "url": "https://plus.boulderwelt.de/event/16915"
+    }
+   ],
    "origin": "scraper:boulderwelt_frankfurt"
   },
   {
@@ -10436,6 +9824,18 @@
    "source": "https://oper-frankfurt.de/de/spielplan/alcina_2/?id_datum=4889",
    "english": false,
    "id": "b6bbf1c0d931",
+   "dates": [
+    {
+     "date": "2027-02-20",
+     "time": "18:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16042&languages=de"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "19:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16047&languages=de"
+    }
+   ],
    "origin": "scraper:oper_frankfurt"
   },
   {
@@ -10449,10 +9849,32 @@
    "address": "Carlo-Schmid-Platz 1, 60325 Frankfurt am Main",
    "description": "Classical music at Oper Frankfurt – Bockenheimer Depot, Frankfurt. See the organiser's page for programme and tickets.",
    "price": "",
-   "url": "https://oper-frankfurt.de/de/spielplan/skaterherz/?id_datum=4895",
+   "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16261&languages=de",
    "source": "https://oper-frankfurt.de/de/spielplan/skaterherz/?id_datum=4895",
    "english": false,
    "id": "fdef9d084552",
+   "dates": [
+    {
+     "date": "2027-02-20",
+     "time": "18:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16261&languages=de"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "11:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16507&languages=de"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "11:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16508&languages=de"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "18:00",
+     "url": "https://oper-frankfurt.eventim-inhouse.de/webshop/webticket/shop?event=16262&languages=de"
+    }
+   ],
    "origin": "scraper:oper_frankfurt"
   },
   {
@@ -10706,6 +10128,23 @@
    "origin": "scraper:staatstheater_mainz"
   },
   {
+   "title": "VIVALDI - Die Vier Jahreszeiten | Philharmonie der Solisten | Vladik Otaryan",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-21",
+   "time": "18:00",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/VIVALDI-Die-Vier-Jahreszeiten-Philharmonie-der-Solisten-Vladik-Otaryan-am-21-Februar-2027-Kurhaus-Wiesbaden/KC6NDL9",
+   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
+   "english": false,
+   "id": "a012756cc358",
+   "origin": "scraper:termine_kurhaus"
+  },
+  {
    "title": "Deutschland Dein Frankfurterisch",
    "title_en": "",
    "category": "music",
@@ -10789,6 +10228,890 @@
    "english": false,
    "id": "555c3d606342",
    "origin": "scraper:schlachthof_wiesbaden"
+  },
+  {
+   "title": "FOREVER THE BEST SHOW ABOUT THE KING OF POP",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-23",
+   "time": "20:00",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=160268&eventId=273311",
+   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
+   "english": false,
+   "id": "d0b3340da576",
+   "origin": "scraper:kurhaus_wiesbaden"
+  },
+  {
+   "title": "Technik Boost Workshop Koordination 2",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/16941",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "75cb9361ee47",
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Delay the Sadness",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-24",
+   "time": "19:30",
+   "venue": "Staatstheater Mainz – Großes Haus",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21554",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/delay-the-sadness",
+   "english": false,
+   "id": "c26c1d4f6799",
+   "dates": [
+    {
+     "date": "2027-02-24",
+     "time": "19:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21554"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "19:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21555"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Bill Laurance & Michael League",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-24",
+   "time": "20:00",
+   "venue": "Alte Oper Frankfurt – Mozart Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €29",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=79467",
+   "source": "https://www.alteoper.de/de/programm/bill-laurance-michael-league/19233",
+   "english": false,
+   "id": "c179adc176df",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Escape The Internet Tour II - 2027",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-24",
+   "time": "20:00",
+   "venue": "Batschkapp",
+   "city": "Frankfurt",
+   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
+   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://www.batschkapp.net/events/escape-the-internet-tour-ii-2027-frankfurt-batschkapp-2027-02-24-200000",
+   "source": "https://www.batschkapp.net/batschkapp",
+   "english": false,
+   "id": "64a12003b755",
+   "origin": "scraper:batschkapp"
+  },
+  {
+   "title": "Vivaldis Vier Jahreszeiten",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-24",
+   "time": "20:00",
+   "venue": "Alte Oper Frankfurt – Großer Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €64.90",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=78072",
+   "source": "https://www.alteoper.de/de/programm/vivaldis-vier-jahreszeiten/19189",
+   "english": false,
+   "id": "b88a7019d12f",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Wildes Holz - Klassiker",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-24",
+   "time": "20:00",
+   "venue": "Frankfurter Hof Mainz",
+   "city": "Mainz",
+   "address": "Augustinerstr. 55, 55116 Mainz",
+   "description": "Concert at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://frankfurter-hof-mainz.reservix.de/p/reservix/event/2572651",
+   "source": "https://www.frankfurter-hof-mainz.de/programm-tickets/details/wildes-holz-klassiker-1/",
+   "english": false,
+   "id": "a9b908476e07",
+   "origin": "scraper:frankfurter_hof_mainz"
+  },
+  {
+   "title": "The Butterfly Who Flew Into The Rave",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-24",
+   "time": "21:00",
+   "venue": "Staatstheater Mainz – U17",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – U17, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21557",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/the-butterfly-who-flew-into-the-rave",
+   "english": false,
+   "id": "f324507ea189",
+   "dates": [
+    {
+     "date": "2027-02-24",
+     "time": "21:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21557"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "21:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21556"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Willkommen im Paradies",
+   "title_en": "",
+   "category": "art",
+   "date": "2027-02-24",
+   "time": "",
+   "venue": "Städel Museum",
+   "city": "Frankfurt",
+   "address": "Schaumainkai 63, 60596 Frankfurt am Main",
+   "description": "Exhibition at Städel Museum, on until 27 Jun 2027.",
+   "price": "",
+   "url": "https://www.staedelmuseum.de/de/ausstellungen-programm",
+   "source": "https://www.staedelmuseum.de/de/ausstellungen-programm",
+   "english": false,
+   "end_date": "2027-06-27",
+   "id": "200ffd68a61d",
+   "origin": "scraper:staedel"
+  },
+  {
+   "title": "Stuck",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-25",
+   "time": "18:30",
+   "venue": "Staatstheater Mainz – Kleines Haus",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – Kleines Haus, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21558",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/stuck",
+   "english": false,
+   "id": "3b6e0c0f8b38",
+   "dates": [
+    {
+     "date": "2027-02-25",
+     "time": "18:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21558"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "19:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21559"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Silent Echo",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-25",
+   "time": "19:30",
+   "venue": "Staatstheater Darmstadt – Kleines Haus",
+   "city": "Darmstadt",
+   "address": "Georg-Büchner-Platz 1, 64283 Darmstadt",
+   "description": "Classical music at Staatstheater Darmstadt – Kleines Haus, Darmstadt. See the organiser's page for programme and tickets.",
+   "price": "10,00 € bis 50,00 €",
+   "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/silent-echo.2290/#event-13916",
+   "source": "https://www.staatstheater-darmstadt.de/veranstaltungen/silent-echo.2290/#event-13916",
+   "english": false,
+   "id": "562079be4bae",
+   "dates": [
+    {
+     "date": "2027-02-25",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/silent-echo.2290/#event-13916"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "19:30",
+     "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/silent-echo.2290/#event-14806"
+    }
+   ],
+   "origin": "scraper:staatstheater_darmstadt"
+  },
+  {
+   "title": "The Magic of Queen Classic",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-25",
+   "time": "19:30",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/The-Magic-of-Queen-Classic-am-25-Februar-2027-Kurhaus-Wiesbaden/bLMbJ87",
+   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
+   "english": false,
+   "id": "60c55d7761bd",
+   "origin": "scraper:termine_kurhaus"
+  },
+  {
+   "title": "Outlander in Concert",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-25",
+   "time": "20:00",
+   "venue": "Jahrhunderthalle Frankfurt",
+   "city": "Frankfurt",
+   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
+   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10229766070703",
+   "source": "https://www.jahrhunderthalle.de/programm/outlander-in-concert/25-02-2027/20-00",
+   "english": false,
+   "id": "72bb40fcc5f3",
+   "origin": "scraper:jahrhunderthalle"
+  },
+  {
+   "title": "Paddington Trio",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-25",
+   "time": "20:00",
+   "venue": "Alte Oper Frankfurt – Mozart Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Concert at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €24",
+   "url": "https://www.frankfurtticket.de/tickets/5-kammerkonzert-2026-27-18152.76720/",
+   "source": "https://www.alteoper.de/de/programm/paddington-trio/18822",
+   "english": false,
+   "id": "e0a2361e3426",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Sarah Maria Sun & Jan Philipp Schulze",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-26",
+   "time": "13:00",
+   "venue": "Alte Oper Frankfurt – Mozart Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €28",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76392",
+   "source": "https://www.alteoper.de/de/programm/sarah-maria-sun-jan-philipp-schulze/18873",
+   "english": false,
+   "id": "d6ee0d14c670",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Theaterführung Tanzmainz Festival",
+   "title_en": "",
+   "category": "festival",
+   "date": "2027-02-26",
+   "time": "17:00",
+   "venue": "Staatstheater Mainz",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Festival at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21596",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/theaterfuhrung-tanzmainzfestival",
+   "english": false,
+   "id": "64660b340823",
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Einführung für Boulderneulinge",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/16945",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "28802529beb2",
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Junyan Chen",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "venue": "Frankfurter Hof Mainz",
+   "city": "Mainz",
+   "address": "Augustinerstr. 55, 55116 Mainz",
+   "description": "Classical music at Frankfurter Hof Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://frankfurter-hof-mainz.reservix.de/p/reservix/event/2574240",
+   "source": "https://www.frankfurter-hof-mainz.de/programm-tickets/details/junyan-chen-1/",
+   "english": false,
+   "id": "e80f2bf80f64",
+   "origin": "scraper:frankfurter_hof_mainz"
+  },
+  {
+   "title": "ABBA Gold - The Concert Show - #Emotion",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://kurhaus.wiesbaden.de/info-networking-event?id=168139&eventId=281329",
+   "source": "https://kurhaus.wiesbaden.de/veranstaltungen/veranstaltungskalender",
+   "english": false,
+   "id": "303b32ce0289",
+   "origin": "scraper:kurhaus_wiesbaden"
+  },
+  {
+   "title": "Die Nacht der Musicals",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Jahrhunderthalle Frankfurt",
+   "city": "Frankfurt",
+   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
+   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10229869360359&tourId=10229870709307",
+   "source": "https://www.jahrhunderthalle.de/programm/die-nacht-der-musicals/26-02-2027/20-00",
+   "english": false,
+   "id": "c566f3c1dbbe",
+   "origin": "scraper:jahrhunderthalle"
+  },
+  {
+   "title": "Madeline Juno",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Batschkapp",
+   "city": "Frankfurt",
+   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
+   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://www.batschkapp.net/events/madeline-juno-frankfurt-batschkapp-2027-02-26-200000",
+   "source": "https://www.batschkapp.net/batschkapp",
+   "english": false,
+   "id": "40ca716078c3",
+   "origin": "scraper:batschkapp"
+  },
+  {
+   "title": "The Menzingers / Special Guests: The Flatliners",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Schlachthof Wiesbaden – Halle",
+   "city": "Wiesbaden",
+   "address": "Murnaustr. 1, 65189 Wiesbaden",
+   "description": "Concert at Schlachthof Wiesbaden – Halle, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "€45,65",
+   "url": "https://schlachthof-wiesbaden.de/events/the-menzingers-2027",
+   "source": "https://schlachthof-wiesbaden.de/konzert",
+   "english": false,
+   "id": "d7866ae75e69",
+   "origin": "scraper:schlachthof_wiesbaden"
+  },
+  {
+   "title": "Ultha / Sun Worship",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Schlachthof Wiesbaden – Kesselhaus",
+   "city": "Wiesbaden",
+   "address": "Murnaustr. 1, 65189 Wiesbaden",
+   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "€23,10",
+   "url": "https://schlachthof-wiesbaden.de/events/ultha-sun-worshop-2027",
+   "source": "https://schlachthof-wiesbaden.de/konzert",
+   "english": false,
+   "id": "40b7e6c025d6",
+   "origin": "scraper:schlachthof_wiesbaden"
+  },
+  {
+   "title": "The Dance Gene - Mainz",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Staatstheater Mainz – U17",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – U17, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21576",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/the-dance-gene-mainz",
+   "english": false,
+   "id": "3a3d0ff9f6f4",
+   "dates": [
+    {
+     "date": "2027-02-26",
+     "time": "21:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21576"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "21:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21577"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Thy Art Is Murder",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-26",
+   "time": "",
+   "venue": "Schlachthof Wiesbaden – Kesselhaus",
+   "city": "Wiesbaden",
+   "address": "Murnaustr. 1, 65189 Wiesbaden",
+   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://schlachthof-wiesbaden.de/events/thy-art-is-murder-2027",
+   "source": "https://schlachthof-wiesbaden.de/konzert",
+   "english": false,
+   "id": "41a09c1ac181",
+   "origin": "scraper:schlachthof_wiesbaden"
+  },
+  {
+   "title": "Peter und der Wolf",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-27",
+   "time": "10:00",
+   "venue": "Staatstheater Mainz",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21226",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/konzerte-26-27/peter-und-der-wolf2",
+   "english": false,
+   "id": "bdee32785eb3",
+   "dates": [
+    {
+     "date": "2027-02-27",
+     "time": "10:00",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21226"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "11:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21227"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Workshop für Familien 3–6 Jahre",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-02-27",
+   "time": "10:30",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/16948",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "82ab5dac597b",
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Workshop für Familien 7–10 Jahre",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-02-27",
+   "time": "12:30",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/16949",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "2d70beec479c",
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Grundkurs",
+   "title_en": "",
+   "category": "climbing",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "venue": "Boulderwelt Frankfurt",
+   "city": "Frankfurt",
+   "address": "August-Schanz-Straße 50, 60433 Frankfurt am Main",
+   "description": "Climbing at Boulderwelt Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://plus.boulderwelt.de/event/16919",
+   "source": "https://www.boulderwelt-frankfurt.de/boulderkurse-und-training/",
+   "english": false,
+   "id": "f3a7156efda0",
+   "origin": "scraper:boulderwelt_frankfurt"
+  },
+  {
+   "title": "Vivaldi vertanzt",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Classical music at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/Vivaldi-vertanzt-am-27-Februar-2027-Kurhaus-Wiesbaden/YNtYYBs",
+   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
+   "english": false,
+   "id": "8b983f089285",
+   "origin": "scraper:termine_kurhaus"
+  },
+  {
+   "title": "Chroniques",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "venue": "Staatstheater Mainz – Großes Haus",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – Großes Haus, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21578",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/chroniques",
+   "english": false,
+   "id": "e8699e5b0626",
+   "dates": [
+    {
+     "date": "2027-02-27",
+     "time": "19:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21578"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "19:30",
+     "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21579"
+    }
+   ],
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Eugen Onegin",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "venue": "Hessisches Staatstheater – Großes Haus",
+   "city": "Wiesbaden",
+   "address": "Christian-Zais-Str. 3, 65189 Wiesbaden",
+   "description": "Classical music at Hessisches Staatstheater – Großes Haus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "18 – 132 €",
+   "url": "https://stth-wi-shop.comfortticket.de/de/veranstaltung/af36d77c-e747-455f-95b6-f3d838558d5a/17637",
+   "source": "https://www.staatstheater-wiesbaden.de/spielplan/kalender/2027-02/onegin-26-27/1951/",
+   "english": false,
+   "id": "14515a153706",
+   "origin": "scraper:staatstheater_wiesbaden"
+  },
+  {
+   "title": "Brad Mehldau, Klavier",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-27",
+   "time": "20:00",
+   "venue": "Alte Oper Frankfurt – Großer Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €46",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76547",
+   "source": "https://www.alteoper.de/de/programm/brad-mehldau-klavier/18892",
+   "english": false,
+   "id": "1be0d1003351",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "MiA.",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-27",
+   "time": "20:00",
+   "venue": "KUZ Kulturzentrum Mainz – KUZ, Werkhalle (EG)",
+   "city": "Mainz",
+   "address": "Dagobertstr. 20b, 55116 Mainz",
+   "description": "Concert at KUZ Kulturzentrum Mainz – KUZ, Werkhalle (EG), Mainz. See the organiser's page for programme and tickets.",
+   "price": "VVK 52,50 €",
+   "url": "https://www.eventim.de/event/mia-euphorie-alltag-live-kuz-21488063/",
+   "source": "https://www.kulturzentrummainz.de/programm/veranstaltungen/infos/2000-27-02-2027",
+   "english": false,
+   "id": "cefede7f0dc3",
+   "origin": "scraper:kuz_mainz"
+  },
+  {
+   "title": "SIXX PAXX",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-27",
+   "time": "20:00",
+   "venue": "Jahrhunderthalle Frankfurt",
+   "city": "Frankfurt",
+   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
+   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10229666187347&tourId=10229666512863",
+   "source": "https://www.jahrhunderthalle.de/programm/sixx-paxx/27-02-2027/20-00",
+   "english": false,
+   "id": "daddf8269a5b",
+   "origin": "scraper:jahrhunderthalle"
+  },
+  {
+   "title": "Tsotne Zedginidze, Klavier",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-28",
+   "time": "15:00",
+   "venue": "Alte Oper Frankfurt – Mozart Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Mozart Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €21",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76491",
+   "source": "https://www.alteoper.de/de/programm/tsotne-zedginidze-klavier/18877",
+   "english": false,
+   "id": "5484b774267a",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Musik und Fauna",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-28",
+   "time": "15:30",
+   "venue": "Alte Oper Frankfurt – Zoo Frankfurt",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Zoo Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=-189",
+   "source": "https://www.alteoper.de/de/programm/musik-und-fauna/18952",
+   "english": false,
+   "id": "382bd93b6e03",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "WonderLandi",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-28",
+   "time": "17:30",
+   "venue": "Staatstheater Mainz – Kleines Haus",
+   "city": "Mainz",
+   "address": "Gutenbergplatz 7, 55116 Mainz",
+   "description": "Classical music at Staatstheater Mainz – Kleines Haus, Mainz. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "http://ticket.staatstheater-mainz.de/eventim.webshop/webticket/shop?event=21580",
+   "source": "https://www.staatstheater-mainz.com/veranstaltungen/tanzmainz-festival-update-6/wonderlandi",
+   "english": false,
+   "id": "cc04248c6bce",
+   "origin": "scraper:staatstheater_mainz"
+  },
+  {
+   "title": "Nico Stank - Daddy",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-28",
+   "time": "18:00",
+   "venue": "Kurhaus Wiesbaden",
+   "city": "Wiesbaden",
+   "address": "Kurhausplatz 1, 65189 Wiesbaden",
+   "description": "Concert at Kurhaus Wiesbaden, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4/Nico-Stank-Daddy-am-28-Februar-2027-Kurhaus-Wiesbaden/tjTfZBp",
+   "source": "https://termine.de/calendar/Kurhaus-Wiesbaden/jrgdHS4",
+   "english": false,
+   "id": "e3dec12b1d78",
+   "origin": "scraper:termine_kurhaus"
+  },
+  {
+   "title": "The Simon & Garfunkel Story",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-28",
+   "time": "18:00",
+   "venue": "Jahrhunderthalle Frankfurt",
+   "city": "Frankfurt",
+   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
+   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10229836649283&tourId=10229837320323",
+   "source": "https://www.jahrhunderthalle.de/programm/the-simon-garfunkel-story/28-02-2027/18-00",
+   "english": false,
+   "id": "b8e2cbb2b9bb",
+   "origin": "scraper:jahrhunderthalle"
+  },
+  {
+   "title": "Vika Skladchikova",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-28",
+   "time": "18:30",
+   "venue": "Jahrhunderthalle Frankfurt",
+   "city": "Frankfurt",
+   "address": "Pfaffenwiese 301, 65929 Frankfurt am Main",
+   "description": "Concert at Jahrhunderthalle Frankfurt, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://jahrhunderthalle.myticket.de/selection/event/date?productId=10229910898636&tourId=10229914923976",
+   "source": "https://www.jahrhunderthalle.de/programm/viktoria-skladchikova/28-02-2027/18-30",
+   "english": false,
+   "id": "f206c7e2c2eb",
+   "origin": "scraper:jahrhunderthalle"
+  },
+  {
+   "title": "Filarmonica Joven de Colombia",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-02-28",
+   "time": "19:00",
+   "venue": "Alte Oper Frankfurt – Großer Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €30",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76175",
+   "source": "https://www.alteoper.de/de/programm/filarmonica-joven-de-colombia/18843",
+   "english": false,
+   "id": "8374a530c8e4",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Kapa Tult",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-28",
+   "time": "19:30",
+   "venue": "Schlachthof Wiesbaden – Kesselhaus",
+   "city": "Wiesbaden",
+   "address": "Murnaustr. 1, 65189 Wiesbaden",
+   "description": "Concert at Schlachthof Wiesbaden – Kesselhaus, Wiesbaden. See the organiser's page for programme and tickets.",
+   "price": "€29,45",
+   "url": "https://schlachthof-wiesbaden.de/events/kapa-tult-2027",
+   "source": "https://schlachthof-wiesbaden.de/konzert",
+   "english": false,
+   "id": "a1dac4e7844b",
+   "origin": "scraper:schlachthof_wiesbaden"
+  },
+  {
+   "title": "Lazarus: Ein Musical von David Bowie und Enda Walsh",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-28",
+   "time": "19:30",
+   "venue": "Staatstheater Darmstadt – Großes Haus",
+   "city": "Darmstadt",
+   "address": "Georg-Büchner-Platz 1, 64283 Darmstadt",
+   "description": "Concert at Staatstheater Darmstadt – Großes Haus, Darmstadt. See the organiser's page for programme and tickets.",
+   "price": "15,00 € bis 85,00 €",
+   "url": "https://www.staatstheater-darmstadt.de/veranstaltungen/lazarus-ein-musical-von-david-bowie-und-enda-walsh.2046/#event-14299",
+   "source": "https://www.staatstheater-darmstadt.de/veranstaltungen/lazarus-ein-musical-von-david-bowie-und-enda-walsh.2046/#event-14299",
+   "english": false,
+   "id": "45cb5a1a6897",
+   "origin": "scraper:staatstheater_darmstadt"
+  },
+  {
+   "title": "Tx2",
+   "title_en": "",
+   "category": "music",
+   "date": "2027-02-28",
+   "time": "20:00",
+   "venue": "Batschkapp",
+   "city": "Frankfurt",
+   "address": "Gwinnerstr. 5, 60388 Frankfurt am Main",
+   "description": "Concert at Batschkapp, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://www.batschkapp.net/events/tx2-frankfurt-batschkapp-2027-02-28-200000",
+   "source": "https://www.batschkapp.net/batschkapp",
+   "english": false,
+   "id": "764af5792450",
+   "origin": "scraper:batschkapp"
+  },
+  {
+   "title": "Debüt Schulbesuch: Tsotne Zedginidze",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-03-01",
+   "time": "10:00",
+   "venue": "Alte Oper Frankfurt – Teilnehmende Schule",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Teilnehmende Schule, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "",
+   "url": "https://www.alteoper.de/de/programm/debut-schulbesuch-tsotne-zedginidze/19295",
+   "source": "https://www.alteoper.de/de/programm/debut-schulbesuch-tsotne-zedginidze/19295",
+   "english": false,
+   "id": "22224763f3b9",
+   "origin": "scraper:alte_oper"
+  },
+  {
+   "title": "Ensemble Pygmalion",
+   "title_en": "",
+   "category": "classical",
+   "date": "2027-03-01",
+   "time": "20:00",
+   "venue": "Alte Oper Frankfurt – Großer Saal",
+   "city": "Frankfurt",
+   "address": "Opernplatz 1, 60313 Frankfurt am Main",
+   "description": "Classical music at Alte Oper Frankfurt – Großer Saal, Frankfurt. See the organiser's page for programme and tickets.",
+   "price": "from €36",
+   "url": "https://shop.alteoper.de/webshop/webticket/shop?event=76403",
+   "source": "https://www.alteoper.de/de/programm/ensemble-pygmalion/18899",
+   "english": false,
+   "id": "775daf6e1e15",
+   "origin": "scraper:alte_oper"
   }
  ]
 }
